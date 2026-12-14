@@ -8,6 +8,26 @@ AGPL-3.0; upstream attribution and source history are retained. Original game
 files are supplied separately. **Playable final-retail private matches are not
 implemented yet.**
 
+## Showcase
+
+Recorded on 14 December 2026 on the original 1.74.0.0.104319 client connected to
+the [ORPHEUS](https://github.com/leafall903/ORPHEUS) native private server (not
+this repository's own tooling), playing Quick Play against server-controlled
+bots.
+
+![Loot boxes opening in a seamless loop](docs/media/showcase/lootbox-loop.gif)
+
+Loot boxes opening and showing their rewards (seamless 18-second loop;
+[higher-quality MP4](docs/media/showcase/lootbox-loop.mp4)).
+
+| Hero select (Havana) | Hero select (Volskaya Industries) |
+|---|---|
+| ![Assemble your team on Havana with the timer at 29](docs/media/showcase/hero-select-havana.jpg) | ![Selecting Pharah on Volskaya Industries](docs/media/showcase/hero-select-volskaya.jpg) |
+
+| Scoreboard, mid-match | Scoreboard, late game |
+|---|---|
+| ![Tab scoreboard mid-match](docs/media/showcase/scoreboard-midmatch.jpg) | ![Tab scoreboard late in the match](docs/media/showcase/scoreboard-late.jpg) |
+
 The active target is the supplied final OW1 build **1.74.0.0.104319**, from
 `Overwatch1.74.0.0.104319.7z`. The old 1.0.1 ISO is no longer available or
 required for current development. Disc and beta code/notes remain historical
