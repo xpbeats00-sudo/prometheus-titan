@@ -1,0 +1,3706 @@
+{
+  "heroes": {
+    "Ana": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 9.333333333333334,
+          "authored_ability_state": true,
+          "presses_per_game": 12.11111111111111
+        },
+        "ability2": {
+          "activations_per_game": 12.222222222222221,
+          "authored_ability_state": true,
+          "presses_per_game": 15.777777777777779
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 29.77777777777778
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 123.88888888888889
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 3.111111111111111
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 4.777777777777778,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 1.8876712328767122,
+          "damage_per_game": 821.9113235151486,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 2.210526315789474,
+          "damage_per_game": 655.0683146443304,
+          "games": 3.0
+        },
+        "medium": {
+          "accuracy": 1.6078767123287672,
+          "damage_per_game": 560.0698943367403,
+          "games": 4.0
+        }
+      },
+      "damage_per_game": 649.9230187011389,
+      "damage_taken_per_game": 915.3271044629946,
+      "deaths": 37.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 711.1871605016529,
+      "environmental_deaths": 4.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 9,
+      "healing_per_game": 3471.3997324685974,
+      "healing_per_minute": 586.6174900696985,
+      "kd": 0.4864864864864865,
+      "kills": 18.0,
+      "never_used": {
+        "ultimate: pressed but the ability state never began in the runtime": 4,
+        "ultimate: ultimate never charged": 5
+      },
+      "role": "Support",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 26.555555555555557,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8904998887242112,
+      "time_near_objective_s_per_game": 169.51111111111112,
+      "time_on_objective_s_per_game": 108.82666666666665,
+      "ultimates_per_game": 0.0
+    },
+    "Ashe": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 0.6666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 1.0
+        },
+        "ability2": {
+          "activations_per_game": 10.333333333333334,
+          "authored_ability_state": true,
+          "presses_per_game": 10.333333333333334
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 5.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 87.33333333333333
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.410958904109589,
+          "damage_per_game": 737.0,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 17.436363636363637,
+          "damage_per_game": 3093.228105286731,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.10483870967741936,
+          "damage_per_game": 629.9363575608947,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 1486.7214876158753,
+      "damage_taken_per_game": 1406.6666666666679,
+      "deaths": 21.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 909.59650295683,
+      "environmental_deaths": 2.0,
+      "flank_index": 0.0379746835443038,
+      "front_line_index_m": 4.399516749115365,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.3333333333333333,
+      "kills": 7.0,
+      "never_used": {
+        "ability1: pressed but the ability state never began in the runtime": 1,
+        "ultimate: ultimate never charged": 3
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 3.6666666666666665,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8077120295354323,
+      "time_near_objective_s_per_game": 79.12,
+      "time_on_objective_s_per_game": 28.549333333333337,
+      "ultimates_per_game": 0.0
+    },
+    "Baptiste": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 4.375,
+          "authored_ability_state": true,
+          "presses_per_game": 4.375
+        },
+        "ability2": {
+          "activations_per_game": 2.5,
+          "authored_ability_state": true,
+          "presses_per_game": 3.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 3.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 170.875
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 19.625
+        },
+        "ultimate": {
+          "activations_per_game": 0.125,
+          "authored_ability_state": true,
+          "presses_per_game": 0.125
+        }
+      },
+      "accuracy": 0.4104938271604938,
+      "allies_healed_per_game": 3.5,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.26476190476190475,
+          "damage_per_game": 1540.8443582097836,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 0.5694117647058824,
+          "damage_per_game": 2720.131659793213,
+          "games": 2.0
+        },
+        "medium": {
+          "accuracy": 0.42388059701492536,
+          "damage_per_game": 1612.7122161550924,
+          "games": 4.0
+        }
+      },
+      "damage_per_game": 1871.6001125782955,
+      "damage_taken_per_game": 1684.3570665566215,
+      "deaths": 33.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 733.8411109810024,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 8,
+      "healing_per_game": 193.0455542227735,
+      "healing_per_minute": 24.859098814915537,
+      "kd": 0.8484848484848485,
+      "kills": 28.0,
+      "never_used": {
+        "ability2: situation arose but the difficulty roll never pressed it": 1,
+        "ultimate: ultimate never charged": 7
+      },
+      "role": "Support",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 2.375,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.9028968517393822,
+      "time_near_objective_s_per_game": 234.18800000000002,
+      "time_on_objective_s_per_game": 148.90200000000002,
+      "ultimates_per_game": 0.125
+    },
+    "Bastion": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 29.142857142857142
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 95.0
+        },
+        "secondary": {
+          "activations_per_game": 1.0,
+          "authored_ability_state": true,
+          "presses_per_game": 1.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.8571428571428571
+        }
+      },
+      "accuracy": 0.5123271196632592,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.313543599257885,
+          "damage_per_game": 1778.3522479812539,
+          "games": 4.0
+        },
+        "hard": {
+          "accuracy": 0.8786324786324786,
+          "damage_per_game": 3454.043468817516,
+          "games": 3.0
+        }
+      },
+      "damage_per_game": 2496.505628339652,
+      "damage_taken_per_game": 1426.6340130803285,
+      "deaths": 28.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 591.4474238959508,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.02976190476190476,
+      "front_line_index_m": 0.06922712155397708,
+      "games": 7,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.9642857142857142,
+      "kills": 55.0,
+      "never_used": {
+        "ability1: disabled for AI: a sentry cannot walk the route; the AI stays in recon": 7,
+        "secondary: its situation never arose": 2,
+        "ultimate: pressed but the ability state never began in the runtime": 5,
+        "ultimate: ultimate never charged": 2
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 24.142857142857142,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.9016998771173169,
+      "time_near_objective_s_per_game": 221.82628571428572,
+      "time_on_objective_s_per_game": 184.4754285714286,
+      "ultimates_per_game": 0.0
+    },
+    "Brigitte": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 10.4,
+          "authored_ability_state": true,
+          "presses_per_game": 10.6
+        },
+        "ability2": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 13.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 6.4
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 51.4
+        },
+        "secondary": {
+          "activations_per_game": 22.6,
+          "authored_ability_state": true,
+          "presses_per_game": 19.2
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.0,
+          "damage_per_game": 1350.0,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.0,
+          "damage_per_game": 1047.8601281609126,
+          "games": 2.0
+        },
+        "medium": {
+          "accuracy": 0.0,
+          "damage_per_game": 1170.2427116839463,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 1157.2411359379435,
+      "damage_taken_per_game": 2243.3859341606767,
+      "deaths": 42.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1088.7385833363373,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 5,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.14285714285714285,
+      "kills": 6.0,
+      "never_used": {
+        "ability2: pressed but the ability state never began in the runtime": 5,
+        "ultimate: ultimate never charged": 5
+      },
+      "role": "Support",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 4.8,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.786806803808002,
+      "time_near_objective_s_per_game": 94.31039999999999,
+      "time_on_objective_s_per_game": 55.894400000000005,
+      "ultimates_per_game": 0.0
+    },
+    "Cassidy": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 6.333333333333333,
+          "authored_ability_state": true,
+          "presses_per_game": 8.666666666666666
+        },
+        "ability2": {
+          "activations_per_game": 8.0,
+          "authored_ability_state": true,
+          "presses_per_game": 11.333333333333334
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 1.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 183.33333333333334
+        },
+        "ultimate": {
+          "activations_per_game": 2.0,
+          "authored_ability_state": true,
+          "presses_per_game": 2.0
+        }
+      },
+      "accuracy": 0.4442446043165468,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.358974358974359,
+          "damage_per_game": 3556.8790480067814,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.5227272727272727,
+          "damage_per_game": 8324.733483522818,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.3897058823529412,
+          "damage_per_game": 3186.8935400791433,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 5022.835357202915,
+      "damage_taken_per_game": 2054.961286375117,
+      "deaths": 15.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1008.0783527636917,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.9031719061035209,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 2.4,
+      "kills": 36.0,
+      "never_used": {},
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 1.0,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8962517844693071,
+      "time_near_objective_s_per_game": 253.58399999999997,
+      "time_on_objective_s_per_game": 145.54133333333334,
+      "ultimates_per_game": 2.0
+    },
+    "D.Va": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 2.875
+        },
+        "ability2": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 6.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 88.625
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 35.5
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 5.5
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.4379263301500682,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.1872791519434629,
+          "damage_per_game": 782.2999996244907,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 0.8428571428571429,
+          "damage_per_game": 529.3851467653145,
+          "games": 2.0
+        },
+        "medium": {
+          "accuracy": 0.55,
+          "damage_per_game": 769.0,
+          "games": 4.0
+        }
+      },
+      "damage_per_game": 712.4212865974513,
+      "damage_taken_per_game": 537.8381426497888,
+      "deaths": 27.0,
+      "defensive_ability_uses_per_game": 5.5,
+      "distance_walked_m_per_game": 689.6414141372119,
+      "environmental_deaths": 2.0,
+      "flank_index": 0.0,
+      "front_line_index_m": -3.242990507018845,
+      "games": 8,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.14814814814814814,
+      "kills": 4.0,
+      "never_used": {
+        "ability1: its situation never arose": 3,
+        "ability2: its situation never arose": 2,
+        "secondary: its situation never arose": 2,
+        "ultimate: disabled for AI: the AI does not drive the ejected pilot body": 8
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 73.625,
+      "team_damage_taken_share": 0.05082786381161273,
+      "time_alive_share": 0.9162356599229777,
+      "time_near_objective_s_per_game": 70.128,
+      "time_on_objective_s_per_game": 10.838000000000001,
+      "ultimates_per_game": 0.0
+    },
+    "Doomfist": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 2.5,
+          "authored_ability_state": true,
+          "presses_per_game": 4.5
+        },
+        "ability2": {
+          "activations_per_game": 7.0,
+          "authored_ability_state": true,
+          "presses_per_game": 11.5
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 2.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 36.5
+        },
+        "secondary": {
+          "activations_per_game": 10.0,
+          "authored_ability_state": true,
+          "presses_per_game": 11.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.5,
+          "authored_ability_state": true,
+          "presses_per_game": 0.5
+        }
+      },
+      "accuracy": 0.45575757575757575,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "medium": {
+          "accuracy": 0.45575757575757575,
+          "damage_per_game": 2032.267564996906,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 2032.267564996906,
+      "damage_taken_per_game": 1739.7145797421226,
+      "deaths": 9.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1042.1592860726266,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.10344827586206896,
+      "front_line_index_m": -12.161140667592415,
+      "games": 2,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.5555555555555556,
+      "kills": 14.0,
+      "never_used": {
+        "ultimate: ultimate never charged": 1
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 2.0,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.845598528725536,
+      "time_near_objective_s_per_game": 67.896,
+      "time_on_objective_s_per_game": 13.144000000000002,
+      "ultimates_per_game": 0.5
+    },
+    "Echo": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 16.0,
+          "authored_ability_state": true,
+          "presses_per_game": 17.5
+        },
+        "ability2": {
+          "activations_per_game": 11.5,
+          "authored_ability_state": true,
+          "presses_per_game": 11.5
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 4.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 73.5
+        },
+        "secondary": {
+          "activations_per_game": 15.0,
+          "authored_ability_state": true,
+          "presses_per_game": 24.5
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "hard": {
+          "accuracy": 1.4587458745874586,
+          "damage_per_game": 5002.712772839304,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 1.7698209718670077,
+          "damage_per_game": 5813.62195487244,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 5408.167363855872,
+      "damage_taken_per_game": 1431.654309845941,
+      "deaths": 14.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 704.6992682621552,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.00684931506849315,
+      "front_line_index_m": 0.7286230015507423,
+      "games": 2,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.1428571428571428,
+      "kills": 16.0,
+      "never_used": {
+        "ultimate: disabled for AI: duplicate swaps the hero body mid-life": 2
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 2.5,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.7726935851335401,
+      "time_near_objective_s_per_game": 132.424,
+      "time_on_objective_s_per_game": 45.672000000000004,
+      "ultimates_per_game": 0.0
+    },
+    "Genji": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 6.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 6.666666666666667
+        },
+        "ability2": {
+          "activations_per_game": 5.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 7.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 38.666666666666664
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 34.666666666666664
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 1.1666666666666667,
+          "damage_per_game": 2655.4600012135515,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 3.357142857142857,
+          "damage_per_game": 1628.179997663498,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 1.7878787878787878,
+          "damage_per_game": 2196.3734070658684,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 2160.0044686476394,
+      "damage_taken_per_game": 1740.0,
+      "deaths": 26.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1194.1729453609078,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.27631578947368424,
+      "front_line_index_m": -2.298596467319722,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.2692307692307692,
+      "kills": 7.0,
+      "never_used": {
+        "secondary: no AI usage hint for this slot (never pressed)": 3,
+        "ultimate: ultimate never charged": 3
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 32.0,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.7827133420693713,
+      "time_near_objective_s_per_game": 49.328,
+      "time_on_objective_s_per_game": 15.226666666666667,
+      "ultimates_per_game": 0.0
+    },
+    "Hanzo": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 2.0,
+          "authored_ability_state": false,
+          "presses_per_game": 17.0
+        },
+        "ability2": {
+          "activations_per_game": 10.666666666666666,
+          "authored_ability_state": false,
+          "presses_per_game": 16.666666666666668
+        },
+        "jump": {
+          "activations_per_game": 0.6666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 3.3333333333333335
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 116.33333333333333
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 2.0
+        }
+      },
+      "accuracy": 0.6546961325966851,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.4953271028037383,
+          "damage_per_game": 3244.157936096192,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.7215686274509804,
+          "damage_per_game": 6824.939807963517,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 5631.345850674409,
+      "damage_taken_per_game": 872.3304460228533,
+      "deaths": 8.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 647.3429571447118,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 3.3453388450807666,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 5.875,
+      "kills": 47.0,
+      "never_used": {},
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 0.3333333333333333,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.9310696610005929,
+      "time_near_objective_s_per_game": 277.424,
+      "time_on_objective_s_per_game": 225.4026666666667,
+      "ultimates_per_game": 2.0
+    },
+    "Junkrat": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 18.333333333333332,
+          "authored_ability_state": true,
+          "presses_per_game": 26.0
+        },
+        "ability2": {
+          "activations_per_game": 11.666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 11.666666666666666
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 6.666666666666667
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 83.0
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 23.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.7953020134228188,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.8482758620689655,
+          "damage_per_game": 7273.659429485017,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.7450980392156863,
+          "damage_per_game": 3531.321906798593,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 4778.767747694068,
+      "damage_taken_per_game": 1799.929401913995,
+      "deaths": 19.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1085.0578215809712,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.017094017094017096,
+      "front_line_index_m": -0.22518257791060917,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 2.1578947368421053,
+      "kills": 41.0,
+      "never_used": {
+        "ultimate: disabled for AI: the tire is a possessed body the AI does not drive": 3
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 2.6666666666666665,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8664042331997803,
+      "time_near_objective_s_per_game": 216.21333333333334,
+      "time_on_objective_s_per_game": 135.792,
+      "ultimates_per_game": 0.0
+    },
+    "Lúcio": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ability2": {
+          "activations_per_game": 5.25,
+          "authored_ability_state": true,
+          "presses_per_game": 5.25
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 14.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 71.75
+        },
+        "secondary": {
+          "activations_per_game": 2.625,
+          "authored_ability_state": true,
+          "presses_per_game": 3.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.5803341902313625,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.5672371638141809,
+          "damage_per_game": 2210.394301483664,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 0.789873417721519,
+          "damage_per_game": 2086.0715227437317,
+          "games": 3.0
+        },
+        "medium": {
+          "accuracy": 0.4773936170212766,
+          "damage_per_game": 2282.758633824486,
+          "games": 3.0
+        }
+      },
+      "damage_per_game": 2190.9098840839974,
+      "damage_taken_per_game": 1313.10786106524,
+      "deaths": 44.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 946.3585294609021,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 8,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.1818181818181819,
+      "kills": 52.0,
+      "never_used": {
+        "ability1: disabled for AI: the healing song is the default; the AI never crossfades": 8,
+        "secondary: its situation never arose": 1,
+        "ultimate: ultimate never charged": 8
+      },
+      "role": "Support",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 11.625,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8503433938853032,
+      "time_near_objective_s_per_game": 139.19400000000002,
+      "time_on_objective_s_per_game": 81.546,
+      "ultimates_per_game": 0.0
+    },
+    "Mei": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 7.0,
+          "authored_ability_state": true,
+          "presses_per_game": 8.0
+        },
+        "ability2": {
+          "activations_per_game": 5.0,
+          "authored_ability_state": true,
+          "presses_per_game": 277.5
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 2.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 130.5
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ultimate": {
+          "activations_per_game": 1.0,
+          "authored_ability_state": true,
+          "presses_per_game": 8.0
+        }
+      },
+      "accuracy": 0.6501064584811923,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "hard": {
+          "accuracy": 0.5819935691318328,
+          "damage_per_game": 884.9499994181097,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.7039390088945362,
+          "damage_per_game": 1406.7217652785735,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 1145.8358823483416,
+      "damage_taken_per_game": 2617.140010813451,
+      "deaths": 8.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 793.471893648215,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.006896551724137931,
+      "front_line_index_m": 2.9172715667313414,
+      "games": 2,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.375,
+      "kills": 3.0,
+      "never_used": {
+        "secondary: no AI usage hint for this slot (never pressed)": 2
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 2.0,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.9036813006877155,
+      "time_near_objective_s_per_game": 253.664,
+      "time_on_objective_s_per_game": 174.712,
+      "ultimates_per_game": 1.0
+    },
+    "Mercy": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 16.333333333333332,
+          "authored_ability_state": true,
+          "presses_per_game": 16.333333333333332
+        },
+        "ability2": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 0.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 34.888888888888886
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 116.22222222222223
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.0,
+          "damage_per_game": 0.0,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 0.0,
+          "damage_per_game": 0.0,
+          "games": 3.0
+        },
+        "medium": {
+          "accuracy": 0.0,
+          "damage_per_game": 0.0,
+          "games": 4.0
+        }
+      },
+      "damage_per_game": 0.0,
+      "damage_taken_per_game": 1743.5398694426772,
+      "deaths": 54.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 746.881815921184,
+      "environmental_deaths": 3.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 9,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.0,
+      "kills": 0.0,
+      "never_used": {
+        "ability2: disabled for AI: resurrect needs a dead-ally soul target": 9,
+        "ultimate: ultimate never charged": 9
+      },
+      "role": "Support",
+      "script_diagnostics": 7.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 32.111111111111114,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8420353105501504,
+      "time_near_objective_s_per_game": 109.70666666666666,
+      "time_on_objective_s_per_game": 55.132444444444445,
+      "ultimates_per_game": 0.0
+    },
+    "Moira": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 5.833333333333333,
+          "authored_ability_state": true,
+          "presses_per_game": 5.833333333333333
+        },
+        "ability2": {
+          "activations_per_game": 17.666666666666668,
+          "authored_ability_state": true,
+          "presses_per_game": 22.833333333333332
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 30.666666666666668
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 137.5
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 82.16666666666667
+        },
+        "ultimate": {
+          "activations_per_game": 0.5,
+          "authored_ability_state": true,
+          "presses_per_game": 0.5
+        }
+      },
+      "accuracy": 0.47537444339495344,
+      "allies_healed_per_game": 4.666666666666667,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.3033292231812577,
+          "damage_per_game": 835.2725297079985,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 1.0258531540847984,
+          "damage_per_game": 4688.710059762001,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.2631406044678055,
+          "damage_per_game": 633.3333509365717,
+          "games": 3.0
+        }
+      },
+      "damage_per_game": 1376.5425286646189,
+      "damage_taken_per_game": 1396.0397766708938,
+      "deaths": 32.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 900.0882796691498,
+      "environmental_deaths": 4.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 6,
+      "healing_per_game": 2328.8596350894827,
+      "healing_per_minute": 300.18137836631496,
+      "kd": 0.03125,
+      "kills": 1.0,
+      "never_used": {
+        "ultimate: ultimate never charged": 4
+      },
+      "role": "Support",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 25.166666666666668,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8864989884754392,
+      "time_near_objective_s_per_game": 241.58933333333331,
+      "time_on_objective_s_per_game": 145.05066666666664,
+      "ultimates_per_game": 0.5
+    },
+    "Orisa": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 6.333333333333333,
+          "authored_ability_state": true,
+          "presses_per_game": 8.666666666666666
+        },
+        "ability2": {
+          "activations_per_game": 18.166666666666668,
+          "authored_ability_state": true,
+          "presses_per_game": 26.833333333333332
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 16.166666666666668
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 166.5
+        },
+        "secondary": {
+          "activations_per_game": 195.33333333333334,
+          "authored_ability_state": true,
+          "presses_per_game": 197.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 2.8333333333333335
+        }
+      },
+      "accuracy": 0.39002221773379114,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.37815126050420167,
+          "damage_per_game": 3466.3772891272306,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 0.4032860343539955,
+          "damage_per_game": 3697.7097288715318,
+          "games": 3.0
+        },
+        "medium": {
+          "accuracy": 0.3640856672158155,
+          "damage_per_game": 2290.8768560033086,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 3386.126770145394,
+      "damage_taken_per_game": 3036.6005065614318,
+      "deaths": 16.0,
+      "defensive_ability_uses_per_game": 24.5,
+      "distance_walked_m_per_game": 746.5247493531557,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 1.4010392954559316,
+      "games": 6,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 3.0,
+      "kills": 48.0,
+      "never_used": {
+        "ultimate: pressed but the ability state never began in the runtime": 6
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 14.5,
+      "team_damage_taken_share": 0.19217799326084326,
+      "time_alive_share": 0.9423265807243707,
+      "time_near_objective_s_per_game": 256.3813333333333,
+      "time_on_objective_s_per_game": 165.7706666666667,
+      "ultimates_per_game": 0.0
+    },
+    "Pharah": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 15.333333333333334,
+          "authored_ability_state": true,
+          "presses_per_game": 15.666666666666666
+        },
+        "ability2": {
+          "activations_per_game": 7.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 7.666666666666667
+        },
+        "jump": {
+          "activations_per_game": 6.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 9.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 95.33333333333333
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 0.6666666666666666
+        }
+      },
+      "accuracy": 0.7714285714285715,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 1.1181818181818182,
+          "damage_per_game": 6856.350195543898,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.6125,
+          "damage_per_game": 3581.733403825284,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 4673.272334398155,
+      "damage_taken_per_game": 1888.5826401392594,
+      "deaths": 19.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1108.1222409130987,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.035398230088495575,
+      "front_line_index_m": 1.2885668453720007,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.631578947368421,
+      "kills": 31.0,
+      "never_used": {
+        "ultimate: never ready when its situation arose (cooldown or still running)": 1,
+        "ultimate: ultimate never charged": 1
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 3.6666666666666665,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8612879486969827,
+      "time_near_objective_s_per_game": 227.73866666666666,
+      "time_on_objective_s_per_game": 152.17066666666668,
+      "ultimates_per_game": 0.6666666666666666
+    },
+    "Reaper": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 3.0,
+          "authored_ability_state": true,
+          "presses_per_game": 3.6
+        },
+        "ability2": {
+          "activations_per_game": 6.7,
+          "authored_ability_state": true,
+          "presses_per_game": 6.7
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 58.1
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 78.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 0.3
+        }
+      },
+      "accuracy": 0.3499260355029586,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.30338983050847457,
+          "damage_per_game": 1981.2525104680747,
+          "games": 5.0
+        },
+        "hard": {
+          "accuracy": 0.3993265993265993,
+          "damage_per_game": 3116.179794667971,
+          "games": 4.0
+        },
+        "medium": {
+          "accuracy": 0.3386904761904762,
+          "damage_per_game": 3078.7571322438516,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 2544.973886325611,
+      "damage_taken_per_game": 2183.2472286384336,
+      "deaths": 58.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 942.1028737407038,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.015217391304347827,
+      "front_line_index_m": -8.204926677542806,
+      "games": 10,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.3448275862068966,
+      "kills": 78.0,
+      "never_used": {
+        "ability1: its situation never arose": 2,
+        "ultimate: ultimate never charged": 8
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 50.4,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8585977571916139,
+      "time_near_objective_s_per_game": 146.744,
+      "time_on_objective_s_per_game": 105.33120000000001,
+      "ultimates_per_game": 0.3
+    },
+    "Reinhardt": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 4.777777777777778,
+          "authored_ability_state": true,
+          "presses_per_game": 17.0
+        },
+        "ability2": {
+          "activations_per_game": 5.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 27.333333333333332
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 23.11111111111111
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 45.22222222222222
+        },
+        "secondary": {
+          "activations_per_game": 5.111111111111111,
+          "authored_ability_state": true,
+          "presses_per_game": 5.111111111111111
+        },
+        "ultimate": {
+          "activations_per_game": 0.2222222222222222,
+          "authored_ability_state": true,
+          "presses_per_game": 0.2222222222222222
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 7.076923076923077,
+          "damage_per_game": 3755.2731318080428,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 3.176470588235294,
+          "damage_per_game": 1472.0744287769,
+          "games": 3.0
+        },
+        "medium": {
+          "accuracy": 2.0555555555555554,
+          "damage_per_game": 793.0267242276275,
+          "games": 4.0
+        }
+      },
+      "damage_per_game": 1677.6529385396996,
+      "damage_taken_per_game": 3588.4825892502913,
+      "deaths": 48.0,
+      "defensive_ability_uses_per_game": 5.111111111111111,
+      "distance_walked_m_per_game": 999.5752533229092,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": -2.3644345919187293,
+      "games": 9,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.6666666666666666,
+      "kills": 32.0,
+      "never_used": {
+        "ultimate: never ready when its situation arose (cooldown or still running)": 1,
+        "ultimate: ultimate never charged": 6
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 19.444444444444443,
+      "team_damage_taken_share": 0.29853136192767854,
+      "time_alive_share": 0.8580073584074777,
+      "time_near_objective_s_per_game": 136.01244444444444,
+      "time_on_objective_s_per_game": 85.77955555555556,
+      "ultimates_per_game": 0.2222222222222222
+    },
+    "Roadhog": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 14.5,
+          "authored_ability_state": true,
+          "presses_per_game": 16.0
+        },
+        "ability2": {
+          "activations_per_game": 3.8333333333333335,
+          "authored_ability_state": true,
+          "presses_per_game": 12.083333333333334
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 18.75
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 103.08333333333333
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 9.916666666666666
+        },
+        "ultimate": {
+          "activations_per_game": 0.6666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 0.6666666666666666
+        }
+      },
+      "accuracy": 0.16341222415658965,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.17,
+          "damage_per_game": 2274.0363647956847,
+          "games": 5.0
+        },
+        "hard": {
+          "accuracy": 0.16181606519208383,
+          "damage_per_game": 1364.7911993113971,
+          "games": 4.0
+        },
+        "medium": {
+          "accuracy": 0.15494691490998616,
+          "damage_per_game": 2333.831524387671,
+          "games": 3.0
+        }
+      },
+      "damage_per_game": 1985.9034328655855,
+      "damage_taken_per_game": 4554.665742010781,
+      "deaths": 47.0,
+      "defensive_ability_uses_per_game": 13.75,
+      "distance_walked_m_per_game": 845.4495604507944,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 2.1449045477829745,
+      "games": 12,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.4042553191489362,
+      "kills": 66.0,
+      "never_used": {
+        "ability2: its situation never arose": 1,
+        "ability2: situation arose but the difficulty roll never pressed it": 2,
+        "ultimate: ultimate never charged": 5
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 15.916666666666666,
+      "team_damage_taken_share": 0.34419478203334997,
+      "time_alive_share": 0.903584625998101,
+      "time_near_objective_s_per_game": 202.57466666666664,
+      "time_on_objective_s_per_game": 137.15333333333334,
+      "ultimates_per_game": 0.6666666666666666
+    },
+    "Sigma": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 4.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 5.333333333333333
+        },
+        "ability2": {
+          "activations_per_game": 11.833333333333334,
+          "authored_ability_state": true,
+          "presses_per_game": 11.666666666666666
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 51.0
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 100.16666666666667
+        },
+        "secondary": {
+          "activations_per_game": 4.0,
+          "authored_ability_state": true,
+          "presses_per_game": 4.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.5,
+          "authored_ability_state": true,
+          "presses_per_game": 0.5
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 1.2470588235294118,
+          "damage_per_game": 3338.9379369832386,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 1.2153846153846153,
+          "damage_per_game": 3583.08235105514,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.9245901639344263,
+          "damage_per_game": 2446.5387518616967,
+          "games": 3.0
+        }
+      },
+      "damage_per_game": 2933.4290801011175,
+      "damage_taken_per_game": 2981.781182092403,
+      "deaths": 26.0,
+      "defensive_ability_uses_per_game": 4.666666666666667,
+      "distance_walked_m_per_game": 838.5278706471981,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 1.1297274266615747,
+      "games": 6,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.8461538461538463,
+      "kills": 48.0,
+      "never_used": {
+        "ultimate: ultimate never charged": 3
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 35.0,
+      "team_damage_taken_share": 0.23289808811012117,
+      "time_alive_share": 0.8943886238675209,
+      "time_near_objective_s_per_game": 154.79733333333334,
+      "time_on_objective_s_per_game": 106.616,
+      "ultimates_per_game": 0.5
+    },
+    "Soldier: 76": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 13.818181818181818,
+          "authored_ability_state": false,
+          "presses_per_game": 18.272727272727273
+        },
+        "ability2": {
+          "activations_per_game": 4.363636363636363,
+          "authored_ability_state": true,
+          "presses_per_game": 4.454545454545454
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 18.454545454545453
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 105.63636363636364
+        },
+        "secondary": {
+          "activations_per_game": 4.454545454545454,
+          "authored_ability_state": true,
+          "presses_per_game": 4.454545454545454
+        },
+        "ultimate": {
+          "activations_per_game": 0.9090909090909091,
+          "authored_ability_state": true,
+          "presses_per_game": 0.9090909090909091
+        }
+      },
+      "accuracy": 0.5301237964236589,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.3760539629005059,
+          "damage_per_game": 2757.61420271105,
+          "games": 5.0
+        },
+        "hard": {
+          "accuracy": 0.7763496143958869,
+          "damage_per_game": 4353.982984042864,
+          "games": 4.0
+        },
+        "medium": {
+          "accuracy": 0.5108853410740203,
+          "damage_per_game": 3680.545622801028,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 3505.9176541207967,
+      "damage_taken_per_game": 1520.322994888237,
+      "deaths": 59.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 837.1489296308403,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.03812316715542522,
+      "front_line_index_m": 4.018688893584717,
+      "games": 11,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.8305084745762712,
+      "kills": 108.0,
+      "never_used": {
+        "ability2: situation arose but the difficulty roll never pressed it": 1,
+        "ultimate: ultimate never charged": 3
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 16.454545454545453,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.864762089393098,
+      "time_near_objective_s_per_game": 200.1090909090909,
+      "time_on_objective_s_per_game": 151.8589090909091,
+      "ultimates_per_game": 0.9090909090909091
+    },
+    "Sombra": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 10.666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 18.22222222222222
+        },
+        "ability2": {
+          "activations_per_game": 22.0,
+          "authored_ability_state": true,
+          "presses_per_game": 50.333333333333336
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 20.77777777777778
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 70.55555555555556
+        },
+        "secondary": {
+          "activations_per_game": 20.11111111111111,
+          "authored_ability_state": true,
+          "presses_per_game": 20.555555555555557
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.6035940803382663,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.5039370078740157,
+          "damage_per_game": 1890.1138797583226,
+          "games": 2.0
+        },
+        "hard": {
+          "accuracy": 0.9355450236966825,
+          "damage_per_game": 1516.8167454963805,
+          "games": 3.0
+        },
+        "medium": {
+          "accuracy": 0.4546027742749054,
+          "damage_per_game": 1333.1123754634275,
+          "games": 4.0
+        }
+      },
+      "damage_per_game": 1518.1252775399441,
+      "damage_taken_per_game": 1924.7715771688324,
+      "deaths": 75.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1169.2614139103673,
+      "environmental_deaths": 4.0,
+      "flank_index": 0.009592326139088728,
+      "front_line_index_m": -1.6316557390269888,
+      "games": 9,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.4,
+      "kills": 30.0,
+      "never_used": {
+        "ultimate: never ready when its situation arose (cooldown or still running)": 1,
+        "ultimate: ultimate never charged": 8
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 17.444444444444443,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.7823273258033803,
+      "time_near_objective_s_per_game": 94.41244444444446,
+      "time_on_objective_s_per_game": 44.29333333333333,
+      "ultimates_per_game": 0.0
+    },
+    "Symmetra": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 20.5,
+          "authored_ability_state": true,
+          "presses_per_game": 66.0
+        },
+        "ability2": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 0.5
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 102.5
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ultimate": {
+          "activations_per_game": 1.0,
+          "authored_ability_state": true,
+          "presses_per_game": 1.0
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "medium": {
+          "accuracy": 21.170731707317074,
+          "damage_per_game": 2641.708119834001,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 2641.708119834001,
+      "damage_taken_per_game": 1547.9570947853294,
+      "deaths": 5.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 756.1939512510077,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.08552631578947369,
+      "front_line_index_m": 4.529690796685441,
+      "games": 2,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 4.6,
+      "kills": 23.0,
+      "never_used": {
+        "ability2: disabled for AI: teleporter exits need a destination plan": 2,
+        "secondary: no AI usage hint for this slot (never pressed)": 2,
+        "ultimate: ultimate never charged": 1
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 0.0,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.91422140484752,
+      "time_near_objective_s_per_game": 126.34400000000001,
+      "time_on_objective_s_per_game": 52.92,
+      "ultimates_per_game": 1.0
+    },
+    "Torbjörn": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 33.5,
+          "authored_ability_state": true,
+          "presses_per_game": 43.5
+        },
+        "ability2": {
+          "activations_per_game": 14.5,
+          "authored_ability_state": true,
+          "presses_per_game": 16.5
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 2.5
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 1.0
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 173.5
+        },
+        "ultimate": {
+          "activations_per_game": 1.5,
+          "authored_ability_state": true,
+          "presses_per_game": 1.5
+        }
+      },
+      "accuracy": 0.340518693162681,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "hard": {
+          "accuracy": 0.34459805427547363,
+          "damage_per_game": 6663.513545416934,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.33267716535433073,
+          "damage_per_game": 3380.653093909865,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 5022.083319663399,
+      "damage_taken_per_game": 1512.9475787740953,
+      "deaths": 7.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 860.6965675330734,
+      "environmental_deaths": 1.0,
+      "flank_index": 0.009900990099009901,
+      "front_line_index_m": 1.6296360729796016,
+      "games": 2,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 2.857142857142857,
+      "kills": 20.0,
+      "never_used": {},
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 2.5,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.915721138101751,
+      "time_near_objective_s_per_game": 266.312,
+      "time_on_objective_s_per_game": 169.704,
+      "ultimates_per_game": 1.5
+    },
+    "Tracer": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 6.666666666666667,
+          "authored_ability_state": true,
+          "presses_per_game": 6.666666666666667
+        },
+        "ability2": {
+          "activations_per_game": 4.333333333333333,
+          "authored_ability_state": true,
+          "presses_per_game": 4.333333333333333
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 11.666666666666666
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 41.333333333333336
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.6841294298921418,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.5855457227138643,
+          "damage_per_game": 2284.848485830223,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.8854166666666666,
+          "damage_per_game": 933.4944202831,
+          "games": 1.0
+        },
+        "medium": {
+          "accuracy": 0.75,
+          "damage_per_game": 1712.272323056685,
+          "games": 1.0
+        }
+      },
+      "damage_per_game": 1643.5384097233361,
+      "damage_taken_per_game": 1755.7765968254062,
+      "deaths": 25.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 1366.071775471303,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.07272727272727272,
+      "front_line_index_m": 0.453863872439705,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.24,
+      "kills": 6.0,
+      "never_used": {
+        "ultimate: ultimate never charged": 3
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 10.0,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.7938785334153452,
+      "time_near_objective_s_per_game": 60.84799999999999,
+      "time_on_objective_s_per_game": 17.184,
+      "ultimates_per_game": 0.0
+    },
+    "Widowmaker": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ability2": {
+          "activations_per_game": 10.666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 10.666666666666666
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 59.666666666666664
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 117.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.6666666666666666,
+          "authored_ability_state": true,
+          "presses_per_game": 0.6666666666666666
+        }
+      },
+      "accuracy": 0.4599250936329588,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.34069400630914826,
+          "damage_per_game": 1398.3695412752859,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.49705304518664045,
+          "damage_per_game": 3135.0068068267387,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 2556.127718309588,
+      "damage_taken_per_game": 819.5833652134494,
+      "deaths": 8.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 619.9379677064894,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": -2.060392351522165,
+      "games": 3,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 2.625,
+      "kills": 21.0,
+      "never_used": {
+        "ability1: disabled for AI: grapple needs an anchor point plan": 3,
+        "ultimate: ultimate never charged": 1
+      },
+      "role": "Damage",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 51.666666666666664,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.9310696610005929,
+      "time_near_objective_s_per_game": 218.66666666666666,
+      "time_on_objective_s_per_game": 169.19466666666668,
+      "ultimates_per_game": 0.6666666666666666
+    },
+    "Winston": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 8.6,
+          "authored_ability_state": true,
+          "presses_per_game": 8.6
+        },
+        "ability2": {
+          "activations_per_game": 9.8,
+          "authored_ability_state": true,
+          "presses_per_game": 10.6
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 39.6
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 47.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 0.0
+        }
+      },
+      "accuracy": 0.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.0,
+          "damage_per_game": 1128.210030913353,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.0,
+          "damage_per_game": 1462.587541761568,
+          "games": 2.0
+        },
+        "medium": {
+          "accuracy": 0.0,
+          "damage_per_game": 1889.0240430633676,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 1566.2866401126448,
+      "damage_taken_per_game": 4083.335996055603,
+      "deaths": 39.0,
+      "defensive_ability_uses_per_game": 9.8,
+      "distance_walked_m_per_game": 1134.173973612875,
+      "environmental_deaths": 2.0,
+      "flank_index": 0.0,
+      "front_line_index_m": -3.1964912334421096,
+      "games": 5,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.15384615384615385,
+      "kills": 6.0,
+      "never_used": {
+        "ability1: situation arose but the difficulty roll never pressed it": 1,
+        "ultimate: ultimate never charged": 5
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 33.2,
+      "team_damage_taken_share": 0.29107840890960823,
+      "time_alive_share": 0.8076118613700404,
+      "time_near_objective_s_per_game": 98.5728,
+      "time_on_objective_s_per_game": 58.480000000000004,
+      "ultimates_per_game": 0.0
+    },
+    "Wrecking Ball": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 1.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ability2": {
+          "activations_per_game": 7.2,
+          "authored_ability_state": true,
+          "presses_per_game": 7.2
+        },
+        "crouch": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 64.2
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 84.0
+        },
+        "secondary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "ultimate": {
+          "activations_per_game": 0.4,
+          "authored_ability_state": true,
+          "presses_per_game": 0.4
+        }
+      },
+      "accuracy": 0.747949699289229,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.7391304347826086,
+          "damage_per_game": 113.49999986588955,
+          "games": 1.0
+        },
+        "hard": {
+          "accuracy": 0.7966666666666666,
+          "damage_per_game": 2138.824745918915,
+          "games": 2.0
+        },
+        "medium": {
+          "accuracy": 0.6483704974271012,
+          "damage_per_game": 953.2261238596201,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 1259.520347884592,
+      "damage_taken_per_game": 5381.9130285311085,
+      "deaths": 31.0,
+      "defensive_ability_uses_per_game": 7.2,
+      "distance_walked_m_per_game": 1026.3153727779224,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": -3.3258386699091758,
+      "games": 5,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.45161290322580644,
+      "kills": 14.0,
+      "never_used": {
+        "ability1: disabled for AI: ball form cannot shoot; the AI stays in walker form": 5,
+        "ability2: its situation never arose": 1,
+        "secondary: disabled for AI: grapple swings need a ball-form route plan": 5,
+        "ultimate: ultimate never charged": 3
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 47.2,
+      "team_damage_taken_share": 0.3016871267633655,
+      "time_alive_share": 0.8389504693429198,
+      "time_near_objective_s_per_game": 110.36800000000001,
+      "time_on_objective_s_per_game": 67.9456,
+      "ultimates_per_game": 0.4
+    },
+    "Zarya": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 4.846153846153846,
+          "authored_ability_state": true,
+          "presses_per_game": 4.923076923076923
+        },
+        "ability2": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 16.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 29.76923076923077
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 85.61538461538461
+        },
+        "ultimate": {
+          "activations_per_game": 0.23076923076923078,
+          "authored_ability_state": true,
+          "presses_per_game": 0.23076923076923078
+        }
+      },
+      "accuracy": 1.0,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 1584.0,
+          "damage_per_game": 1142.4443946528659,
+          "games": 5.0
+        },
+        "hard": {
+          "accuracy": 988.0,
+          "damage_per_game": 1212.8797059377648,
+          "games": 5.0
+        },
+        "medium": {
+          "accuracy": 0.0,
+          "damage_per_game": 1923.3990118699219,
+          "games": 3.0
+        }
+      },
+      "damage_per_game": 1349.7551952740707,
+      "damage_taken_per_game": 3378.3361575821536,
+      "deaths": 62.0,
+      "defensive_ability_uses_per_game": 4.846153846153846,
+      "distance_walked_m_per_game": 736.0777045085536,
+      "environmental_deaths": 0.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 1.6002422184458,
+      "games": 13,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 0.7741935483870968,
+      "kills": 48.0,
+      "never_used": {
+        "ability1: its situation never arose": 2,
+        "ability2: pressed but the ability state never began in the runtime": 13,
+        "ultimate: ultimate never charged": 10
+      },
+      "role": "Tank",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 25.307692307692307,
+      "team_damage_taken_share": 0.23334898868485993,
+      "time_alive_share": 0.8781239537585916,
+      "time_near_objective_s_per_game": 182.832,
+      "time_on_objective_s_per_game": 131.3870769230769,
+      "ultimates_per_game": 0.23076923076923078
+    },
+    "Zenyatta": {
+      "abilities": {
+        "ability1": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 18.0
+        },
+        "ability2": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 15.0
+        },
+        "jump": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 20.75
+        },
+        "melee": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": true,
+          "presses_per_game": 0.0
+        },
+        "primary": {
+          "activations_per_game": 0.0,
+          "authored_ability_state": false,
+          "presses_per_game": 109.08333333333333
+        },
+        "ultimate": {
+          "activations_per_game": 0.3333333333333333,
+          "authored_ability_state": true,
+          "presses_per_game": 0.3333333333333333
+        }
+      },
+      "accuracy": 0.581727781230578,
+      "allies_healed_per_game": 0.0,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.379746835443038,
+          "damage_per_game": 1959.153729870322,
+          "games": 5.0
+        },
+        "hard": {
+          "accuracy": 0.7320169252468265,
+          "damage_per_game": 4563.665109550977,
+          "games": 5.0
+        },
+        "medium": {
+          "accuracy": 0.5965417867435159,
+          "damage_per_game": 4523.9657677777695,
+          "games": 2.0
+        }
+      },
+      "damage_per_game": 3471.8354777218356,
+      "damage_taken_per_game": 1381.5229172875227,
+      "deaths": 54.0,
+      "defensive_ability_uses_per_game": 0.0,
+      "distance_walked_m_per_game": 724.9063282489174,
+      "environmental_deaths": 3.0,
+      "flank_index": 0.0,
+      "front_line_index_m": 0.0,
+      "games": 12,
+      "healing_per_game": 0.0,
+      "healing_per_minute": 0.0,
+      "kd": 1.3703703703703705,
+      "kills": 74.0,
+      "never_used": {
+        "ultimate: its situation never arose": 2,
+        "ultimate: never ready when its situation arose (cooldown or still running)": 2,
+        "ultimate: ultimate never charged": 6
+      },
+      "role": "Support",
+      "script_diagnostics": 0.0,
+      "script_halted_ticks": 0.0,
+      "stuck_events_per_game": 17.5,
+      "team_damage_taken_share": 0.0,
+      "time_alive_share": 0.8870687269609067,
+      "time_near_objective_s_per_game": 194.7306666666667,
+      "time_on_objective_s_per_game": 144.89466666666667,
+      "ultimates_per_game": 0.3333333333333333
+    }
+  },
+  "matches": [
+    {
+      "difficulty": [
+        "easy",
+        "easy"
+      ],
+      "duration_s": 469.824,
+      "error": null,
+      "map": "Dorado",
+      "mode": "Escort",
+      "name": "01_escort_easy_A_vs_E",
+      "objective": {
+        "escort": {
+          "checkpoints": 3,
+          "checkpoints_reached": 1,
+          "overtime": false,
+          "payload_distance_m": 177.95290476262284,
+          "phase": "Complete",
+          "progress": 0.6391301671675731,
+          "track_length_m": 278.4298315181319,
+          "winner": 0
+        },
+        "kind": "escort"
+      },
+      "outcome": {
+        "decided_at_s": 465.024,
+        "finished": true,
+        "winner": 0
+      },
+      "rosters": [
+        [
+          "Reinhardt",
+          "Zarya",
+          "Sombra",
+          "Soldier: 76",
+          "Mercy",
+          "Ana"
+        ],
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ]
+      ],
+      "seed": 11,
+      "teams": [
+        {
+          "damage_dealt": 15049.514744278813,
+          "damage_taken": 23883.69962619122,
+          "deaths": 54,
+          "difficulty": "easy",
+          "healing_done": 4928.244174317857,
+          "kills": 27,
+          "team": 0
+        },
+        {
+          "damage_dealt": 23810.279819080504,
+          "damage_taken": 15049.51474427876,
+          "deaths": 27,
+          "difficulty": "easy",
+          "healing_done": 0.0,
+          "kills": 54,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "medium",
+        "medium"
+      ],
+      "duration_s": 342.688,
+      "error": null,
+      "map": "Junkertown",
+      "mode": "Escort",
+      "name": "02_escort_medium_B_vs_C",
+      "objective": {
+        "escort": {
+          "checkpoints": 3,
+          "checkpoints_reached": 3,
+          "overtime": false,
+          "payload_distance_m": 289.04663103568083,
+          "phase": "Complete",
+          "progress": 1.0,
+          "track_length_m": 289.04663103568083,
+          "winner": 1
+        },
+        "kind": "escort"
+      },
+      "outcome": {
+        "decided_at_s": 337.88800000000003,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Winston",
+          "D.Va",
+          "Tracer",
+          "Genji",
+          "Lúcio",
+          "Zenyatta"
+        ],
+        [
+          "Orisa",
+          "Roadhog",
+          "Reaper",
+          "Cassidy",
+          "Baptiste",
+          "Moira"
+        ]
+      ],
+      "seed": 12,
+      "teams": [
+        {
+          "damage_dealt": 11248.63592162053,
+          "damage_taken": 12487.900729012097,
+          "deaths": 43,
+          "difficulty": "medium",
+          "healing_done": 0.0,
+          "kills": 10,
+          "team": 0
+        },
+        {
+          "damage_dealt": 12487.900729012099,
+          "damage_taken": 11248.63592162053,
+          "deaths": 10,
+          "difficulty": "medium",
+          "healing_done": 2806.7277207593443,
+          "kills": 43,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "hard",
+        "hard"
+      ],
+      "duration_s": 352.48,
+      "error": null,
+      "map": "Rialto",
+      "mode": "Escort",
+      "name": "03_escort_hard_D_vs_F",
+      "objective": {
+        "escort": {
+          "checkpoints": 3,
+          "checkpoints_reached": 3,
+          "overtime": false,
+          "payload_distance_m": 301.66574865061835,
+          "phase": "Complete",
+          "progress": 1.0,
+          "track_length_m": 301.66574865061835,
+          "winner": 1
+        },
+        "kind": "escort"
+      },
+      "outcome": {
+        "decided_at_s": 347.68,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Wrecking Ball",
+          "Sigma",
+          "Sombra",
+          "Ashe",
+          "Brigitte",
+          "Mercy"
+        ],
+        [
+          "Reinhardt",
+          "Orisa",
+          "Hanzo",
+          "Widowmaker",
+          "Ana",
+          "Lúcio"
+        ]
+      ],
+      "seed": 13,
+      "teams": [
+        {
+          "damage_dealt": 9599.20338995502,
+          "damage_taken": 22063.00966499769,
+          "deaths": 54,
+          "difficulty": "hard",
+          "healing_done": 0.0,
+          "kills": 21,
+          "team": 0
+        },
+        {
+          "damage_dealt": 21777.85211391309,
+          "damage_taken": 9599.203389954953,
+          "deaths": 21,
+          "difficulty": "hard",
+          "healing_done": 3410.1866894016944,
+          "kills": 54,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "easy",
+        "easy"
+      ],
+      "duration_s": 600.0,
+      "error": null,
+      "map": "King's Row",
+      "mode": "Hybrid",
+      "name": "04_hybrid_easy_C_vs_G",
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 1,
+          "overtime": false,
+          "payload_distance_m": 118.30653098598084,
+          "phase": "Active",
+          "progress": 0.6175400924048584,
+          "track_length_m": 191.5770853439897,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "outcome": {
+        "decided_at_s": null,
+        "finished": false,
+        "winner": null
+      },
+      "rosters": [
+        [
+          "Orisa",
+          "Roadhog",
+          "Reaper",
+          "Cassidy",
+          "Baptiste",
+          "Moira"
+        ],
+        [
+          "D.Va",
+          "Sigma",
+          "Pharah",
+          "Junkrat",
+          "Moira",
+          "Baptiste"
+        ]
+      ],
+      "seed": 21,
+      "teams": [
+        {
+          "damage_dealt": 16964.447689052442,
+          "damage_taken": 22567.148641995744,
+          "deaths": 40,
+          "difficulty": "easy",
+          "healing_done": 2848.6704767869824,
+          "kills": 49,
+          "team": 0
+        },
+        {
+          "damage_dealt": 22567.148641995736,
+          "damage_taken": 17681.774854875628,
+          "deaths": 51,
+          "difficulty": "easy",
+          "healing_done": 1911.397398020688,
+          "kills": 40,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "medium",
+        "medium"
+      ],
+      "duration_s": 327.456,
+      "error": null,
+      "map": "Numbani",
+      "mode": "Hybrid",
+      "name": "05_hybrid_medium_A_vs_H",
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 2,
+          "overtime": false,
+          "payload_distance_m": 174.53611721542043,
+          "phase": "Complete",
+          "progress": 1.0,
+          "track_length_m": 174.53611721542043,
+          "winner": 1
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "outcome": {
+        "decided_at_s": 322.656,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Reinhardt",
+          "Zarya",
+          "Sombra",
+          "Soldier: 76",
+          "Mercy",
+          "Ana"
+        ],
+        [
+          "Winston",
+          "Wrecking Ball",
+          "Mei",
+          "Torbjörn",
+          "Zenyatta",
+          "Brigitte"
+        ]
+      ],
+      "seed": 22,
+      "teams": [
+        {
+          "damage_dealt": 8485.26521149993,
+          "damage_taken": 16360.469956508796,
+          "deaths": 35,
+          "difficulty": "medium",
+          "healing_done": 4325.434584339776,
+          "kills": 15,
+          "team": 0
+        },
+        {
+          "damage_dealt": 16360.469956508798,
+          "damage_taken": 8485.265211499925,
+          "deaths": 15,
+          "difficulty": "medium",
+          "healing_done": 0.0,
+          "kills": 35,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "hard",
+        "hard"
+      ],
+      "duration_s": 379.824,
+      "error": null,
+      "map": "Eichenwalde",
+      "mode": "Hybrid",
+      "name": "06_hybrid_hard_E_vs_B",
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 0.0,
+          "active_point_progress": 0.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 0,
+          "winner": 0
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 0.0,
+          "phase": "Complete",
+          "progress": 0.0,
+          "track_length_m": 202.56629595084115,
+          "winner": 0
+        },
+        "kind": "hybrid",
+        "payload_unlocked": false
+      },
+      "outcome": {
+        "decided_at_s": 375.024,
+        "finished": true,
+        "winner": 0
+      },
+      "rosters": [
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ],
+        [
+          "Winston",
+          "D.Va",
+          "Tracer",
+          "Genji",
+          "Lúcio",
+          "Zenyatta"
+        ]
+      ],
+      "seed": 23,
+      "teams": [
+        {
+          "damage_dealt": 12672.42183694194,
+          "damage_taken": 4671.396813919804,
+          "deaths": 4,
+          "difficulty": "hard",
+          "healing_done": 0.0,
+          "kills": 47,
+          "team": 0
+        },
+        {
+          "damage_dealt": 4671.396813919803,
+          "damage_taken": 12672.42183694194,
+          "deaths": 47,
+          "difficulty": "hard",
+          "healing_done": 0.0,
+          "kills": 4,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "easy",
+        "easy"
+      ],
+      "duration_s": 319.824,
+      "error": null,
+      "map": "Temple of Anubis",
+      "mode": "Assault",
+      "name": "07_assault_easy_F_vs_D",
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 0.0,
+          "active_point_progress": 0.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 2,
+          "points_captured": 0,
+          "winner": 0
+        },
+        "kind": "assault"
+      },
+      "outcome": {
+        "decided_at_s": 315.024,
+        "finished": true,
+        "winner": 0
+      },
+      "rosters": [
+        [
+          "Reinhardt",
+          "Orisa",
+          "Hanzo",
+          "Widowmaker",
+          "Ana",
+          "Lúcio"
+        ],
+        [
+          "Wrecking Ball",
+          "Sigma",
+          "Sombra",
+          "Ashe",
+          "Brigitte",
+          "Mercy"
+        ]
+      ],
+      "seed": 31,
+      "teams": [
+        {
+          "damage_dealt": 12654.729699688934,
+          "damage_taken": 4993.627138740533,
+          "deaths": 4,
+          "difficulty": "easy",
+          "healing_done": 3069.265223476964,
+          "kills": 36,
+          "team": 0
+        },
+        {
+          "damage_dealt": 4993.627138740534,
+          "damage_taken": 12701.374396273053,
+          "deaths": 36,
+          "difficulty": "easy",
+          "healing_done": 0.0,
+          "kills": 4,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "medium",
+        "medium"
+      ],
+      "duration_s": 349.93600000000004,
+      "error": null,
+      "map": "Hanamura",
+      "mode": "Assault",
+      "name": "08_assault_medium_G_vs_A",
+      "objective": {
+        "capture": {
+          "active_point": 1,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 2,
+          "points_captured": 2,
+          "winner": 1
+        },
+        "kind": "assault"
+      },
+      "outcome": {
+        "decided_at_s": 345.136,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "D.Va",
+          "Sigma",
+          "Pharah",
+          "Junkrat",
+          "Moira",
+          "Baptiste"
+        ],
+        [
+          "Reinhardt",
+          "Zarya",
+          "Sombra",
+          "Soldier: 76",
+          "Mercy",
+          "Ana"
+        ]
+      ],
+      "seed": 32,
+      "teams": [
+        {
+          "damage_dealt": 15160.324507510491,
+          "damage_taken": 8782.307592844067,
+          "deaths": 28,
+          "difficulty": "medium",
+          "healing_done": 839.3036613315137,
+          "kills": 29,
+          "team": 0
+        },
+        {
+          "damage_dealt": 8560.769818096593,
+          "damage_taken": 15194.49224054429,
+          "deaths": 29,
+          "difficulty": "medium",
+          "healing_done": 3337.4978618451946,
+          "kills": 28,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "hard",
+        "hard"
+      ],
+      "duration_s": 503.12,
+      "error": null,
+      "map": "Volskaya Industries",
+      "mode": "Assault",
+      "name": "09_assault_hard_H_vs_C",
+      "objective": {
+        "capture": {
+          "active_point": 1,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 2,
+          "points_captured": 2,
+          "winner": 1
+        },
+        "kind": "assault"
+      },
+      "outcome": {
+        "decided_at_s": 498.32,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Winston",
+          "Wrecking Ball",
+          "Mei",
+          "Torbjörn",
+          "Zenyatta",
+          "Brigitte"
+        ],
+        [
+          "Orisa",
+          "Roadhog",
+          "Reaper",
+          "Cassidy",
+          "Baptiste",
+          "Moira"
+        ]
+      ],
+      "seed": 33,
+      "teams": [
+        {
+          "damage_dealt": 27443.11616350392,
+          "damage_taken": 26844.36015725042,
+          "deaths": 46,
+          "difficulty": "hard",
+          "healing_done": 0.0,
+          "kills": 43,
+          "team": 0
+        },
+        {
+          "damage_dealt": 26844.36015725042,
+          "damage_taken": 27443.116163503924,
+          "deaths": 43,
+          "difficulty": "hard",
+          "healing_done": 5926.845987615043,
+          "kills": 46,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "easy",
+        "easy"
+      ],
+      "duration_s": 474.064,
+      "error": null,
+      "map": "Lijiang Tower",
+      "mode": "Control",
+      "name": "10_control_easy_B_vs_E",
+      "objective": {
+        "capture_progress": 0.0,
+        "kind": "control",
+        "overtime": false,
+        "owner": 1,
+        "phase": "Complete",
+        "round": 1,
+        "round_wins": [
+          0,
+          2
+        ],
+        "scores": [
+          0.0,
+          100.0
+        ],
+        "winner": 1
+      },
+      "outcome": {
+        "decided_at_s": 469.264,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Winston",
+          "D.Va",
+          "Tracer",
+          "Genji",
+          "Lúcio",
+          "Zenyatta"
+        ],
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ]
+      ],
+      "seed": 41,
+      "teams": [
+        {
+          "damage_dealt": 13635.799151242174,
+          "damage_taken": 12784.841053601922,
+          "deaths": 47,
+          "difficulty": "easy",
+          "healing_done": 0.0,
+          "kills": 17,
+          "team": 0
+        },
+        {
+          "damage_dealt": 12784.841053601922,
+          "damage_taken": 14816.610638470649,
+          "deaths": 21,
+          "difficulty": "easy",
+          "healing_done": 0.0,
+          "kills": 47,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "medium",
+        "medium"
+      ],
+      "duration_s": 419.808,
+      "error": null,
+      "map": "Ilios",
+      "mode": "Control",
+      "name": "11_control_medium_D_vs_G",
+      "objective": {
+        "capture_progress": 0.0,
+        "kind": "control",
+        "overtime": false,
+        "owner": 1,
+        "phase": "Complete",
+        "round": 1,
+        "round_wins": [
+          0,
+          2
+        ],
+        "scores": [
+          0.0,
+          100.0
+        ],
+        "winner": 1
+      },
+      "outcome": {
+        "decided_at_s": 415.008,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Wrecking Ball",
+          "Sigma",
+          "Sombra",
+          "Ashe",
+          "Brigitte",
+          "Mercy"
+        ],
+        [
+          "D.Va",
+          "Sigma",
+          "Pharah",
+          "Junkrat",
+          "Moira",
+          "Baptiste"
+        ]
+      ],
+      "seed": 42,
+      "teams": [
+        {
+          "damage_dealt": 3946.924930837201,
+          "damage_taken": 9984.325314694861,
+          "deaths": 40,
+          "difficulty": "medium",
+          "healing_done": 0.0,
+          "kills": 7,
+          "team": 0
+        },
+        {
+          "damage_dealt": 9721.200548394772,
+          "damage_taken": 4050.38581334112,
+          "deaths": 7,
+          "difficulty": "medium",
+          "healing_done": 971.0784148655241,
+          "kills": 39,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "hard",
+        "hard"
+      ],
+      "duration_s": 488.288,
+      "error": null,
+      "map": "Oasis",
+      "mode": "Control",
+      "name": "12_control_hard_A_vs_F",
+      "objective": {
+        "capture_progress": 0.0,
+        "kind": "control",
+        "overtime": false,
+        "owner": 1,
+        "phase": "Complete",
+        "round": 1,
+        "round_wins": [
+          0,
+          2
+        ],
+        "scores": [
+          0.0,
+          100.0
+        ],
+        "winner": 1
+      },
+      "outcome": {
+        "decided_at_s": 483.488,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Reinhardt",
+          "Zarya",
+          "Sombra",
+          "Soldier: 76",
+          "Mercy",
+          "Ana"
+        ],
+        [
+          "Reinhardt",
+          "Orisa",
+          "Hanzo",
+          "Widowmaker",
+          "Ana",
+          "Lúcio"
+        ]
+      ],
+      "seed": 43,
+      "teams": [
+        {
+          "damage_dealt": 9006.191695681206,
+          "damage_taken": 16295.421581668325,
+          "deaths": 43,
+          "difficulty": "hard",
+          "healing_done": 1401.741261943112,
+          "kills": 25,
+          "team": 0
+        },
+        {
+          "damage_dealt": 16255.421581668319,
+          "damage_taken": 9006.191695681213,
+          "deaths": 25,
+          "difficulty": "hard",
+          "healing_done": 1946.522518212396,
+          "kills": 43,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "medium",
+        "medium"
+      ],
+      "duration_s": 319.824,
+      "error": null,
+      "map": "Dorado",
+      "mode": "Escort",
+      "name": "13_escort_medium_I_vs_J",
+      "objective": {
+        "escort": {
+          "checkpoints": 3,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 0.0,
+          "phase": "Complete",
+          "progress": 0.0,
+          "track_length_m": 278.4298315181319,
+          "winner": 0
+        },
+        "kind": "escort"
+      },
+      "outcome": {
+        "decided_at_s": 315.024,
+        "finished": true,
+        "winner": 0
+      },
+      "rosters": [
+        [
+          "Roadhog",
+          "Reinhardt",
+          "Doomfist",
+          "Symmetra",
+          "Ana",
+          "Lúcio"
+        ],
+        [
+          "Zarya",
+          "D.Va",
+          "Sombra",
+          "Echo",
+          "Mercy",
+          "Baptiste"
+        ]
+      ],
+      "seed": 14,
+      "teams": [
+        {
+          "damage_dealt": 15203.379984974872,
+          "damage_taken": 14306.96957489359,
+          "deaths": 12,
+          "difficulty": "medium",
+          "healing_done": 7284.187714402974,
+          "kills": 61,
+          "team": 0
+        },
+        {
+          "damage_dealt": 14306.96957489359,
+          "damage_taken": 15465.879984974887,
+          "deaths": 61,
+          "difficulty": "medium",
+          "healing_done": 140.0,
+          "kills": 12,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "hard",
+        "easy"
+      ],
+      "duration_s": 417.824,
+      "error": null,
+      "map": "Busan",
+      "mode": "Control",
+      "name": "14_control_hard-easy_E_vs_E",
+      "objective": {
+        "capture_progress": 0.0,
+        "kind": "control",
+        "overtime": false,
+        "owner": 0,
+        "phase": "Complete",
+        "round": 1,
+        "round_wins": [
+          2,
+          0
+        ],
+        "scores": [
+          100.0,
+          0.0
+        ],
+        "winner": 0
+      },
+      "outcome": {
+        "decided_at_s": 413.024,
+        "finished": true,
+        "winner": 0
+      },
+      "rosters": [
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ],
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ]
+      ],
+      "seed": 44,
+      "teams": [
+        {
+          "damage_dealt": 23002.439979934694,
+          "damage_taken": 1409.6654360025673,
+          "deaths": 0,
+          "difficulty": "hard",
+          "healing_done": 0.0,
+          "kills": 73,
+          "team": 0
+        },
+        {
+          "damage_dealt": 1409.6654360025673,
+          "damage_taken": 23002.439979934694,
+          "deaths": 73,
+          "difficulty": "easy",
+          "healing_done": 0.0,
+          "kills": 0,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "easy",
+        "hard"
+      ],
+      "duration_s": 248.416,
+      "error": null,
+      "map": "King's Row",
+      "mode": "Hybrid",
+      "name": "15_hybrid_easy-hard_E_vs_E",
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 2,
+          "overtime": false,
+          "payload_distance_m": 191.5770853439897,
+          "phase": "Complete",
+          "progress": 1.0,
+          "track_length_m": 191.5770853439897,
+          "winner": 1
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "outcome": {
+        "decided_at_s": 243.616,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ],
+        [
+          "Roadhog",
+          "Zarya",
+          "Reaper",
+          "Soldier: 76",
+          "Bastion",
+          "Zenyatta"
+        ]
+      ],
+      "seed": 24,
+      "teams": [
+        {
+          "damage_dealt": 1697.1457993974084,
+          "damage_taken": 11890.074094005642,
+          "deaths": 36,
+          "difficulty": "easy",
+          "healing_done": 0.0,
+          "kills": 2,
+          "team": 0
+        },
+        {
+          "damage_dealt": 11865.205727400338,
+          "damage_taken": 1697.1457993974082,
+          "deaths": 2,
+          "difficulty": "hard",
+          "healing_done": 0.0,
+          "kills": 36,
+          "team": 1
+        }
+      ]
+    },
+    {
+      "difficulty": [
+        "hard",
+        "medium"
+      ],
+      "duration_s": 263.072,
+      "error": null,
+      "map": "Hanamura",
+      "mode": "Assault",
+      "name": "16_assault_hard-medium_J_vs_I",
+      "objective": {
+        "capture": {
+          "active_point": 1,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 2,
+          "points_captured": 2,
+          "winner": 1
+        },
+        "kind": "assault"
+      },
+      "outcome": {
+        "decided_at_s": 258.272,
+        "finished": true,
+        "winner": 1
+      },
+      "rosters": [
+        [
+          "Zarya",
+          "D.Va",
+          "Sombra",
+          "Echo",
+          "Mercy",
+          "Baptiste"
+        ],
+        [
+          "Roadhog",
+          "Reinhardt",
+          "Doomfist",
+          "Symmetra",
+          "Ana",
+          "Lúcio"
+        ]
+      ],
+      "seed": 34,
+      "teams": [
+        {
+          "damage_dealt": 10250.359567043048,
+          "damage_taken": 5578.604435375379,
+          "deaths": 20,
+          "difficulty": "hard",
+          "healing_done": 73.4985849399892,
+          "kills": 22,
+          "team": 0
+        },
+        {
+          "damage_dealt": 5353.604435375379,
+          "damage_taken": 10250.359567043048,
+          "deaths": 22,
+          "difficulty": "medium",
+          "healing_done": 1539.517564277407,
+          "kills": 19,
+          "team": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1716 @@
+{
+  "bots": [
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 4,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 8.0, max: 22.0 } / Tap",
+          "not_ready": 6,
+          "presses": 17,
+          "situations_seen": 35
+        },
+        "ability2": {
+          "activations": 1,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 3.0, max: 25.0 } / Tap",
+          "not_ready": 3,
+          "presses": 40,
+          "situations_seen": 79
+        },
+        "primary": {
+          "hits": 4,
+          "presses": 17,
+          "shots": 1
+        },
+        "secondary": {
+          "activations": 6,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 7.0, max: 40.0 } / Hold { ticks: 110, exclusive: true }",
+          "not_ready": 55,
+          "presses": 6,
+          "situations_seen": 67
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 12.0 } / Tap",
+          "not_ready": 72,
+          "presses": 0,
+          "situations_seen": 72
+        }
+      },
+      "accuracy": 1.0,
+      "controller": "A0004000",
+      "critical_hits": 0,
+      "damage_dealt": 365.0,
+      "damage_taken": 3714.7200000000007,
+      "deaths": 6,
+      "difficulty": "medium",
+      "distance_walked_m": 738.7054765225873,
+      "engagements": 2,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Reinhardt",
+      "hits": 4,
+      "kills": 0,
+      "max_ult_charge_percent": 30.844155844155846,
+      "never_used": [
+        {
+          "reason": "ultimate never charged (peak 31%)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Tank",
+      "role_metrics": {
+        "defensive_ability_uses": 6,
+        "front_line_index_m": -3.635146686747871,
+        "team_damage_taken_share": 0.22705460233568345
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 1,
+      "stuck_events": 0,
+      "team": 0,
+      "time_alive_s": 267.456,
+      "time_near_objective_s": 143.136,
+      "time_on_objective_s": 123.408,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 8,
+          "authored_ability_state": true,
+          "hint": "HurtInFight(0.75) / Tap",
+          "not_ready": 49,
+          "presses": 8,
+          "situations_seen": 59
+        },
+        "ability2": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "AllyInFight / Tap",
+          "not_ready": 0,
+          "presses": 17,
+          "situations_seen": 26
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 593,
+          "presses": 105,
+          "shots": 0
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 20.0 } / Tap",
+          "not_ready": 125,
+          "presses": 0,
+          "situations_seen": 125
+        }
+      },
+      "accuracy": 0.0,
+      "controller": "A0004100",
+      "critical_hits": 0,
+      "damage_dealt": 1827.9374598264694,
+      "damage_taken": 6130.023411840424,
+      "deaths": 6,
+      "difficulty": "medium",
+      "distance_walked_m": 606.8194451687799,
+      "engagements": 90,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Zarya",
+      "hits": 593,
+      "kills": 1,
+      "max_ult_charge_percent": 59.96533203124999,
+      "never_used": [
+        {
+          "reason": "pressed 17 times but the ability state never began in the runtime",
+          "slot": "ability2"
+        },
+        {
+          "reason": "ultimate never charged (peak 60%)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Tank",
+      "role_metrics": {
+        "defensive_ability_uses": 8,
+        "front_line_index_m": 2.612184879534848,
+        "team_damage_taken_share": 0.37468504438661776
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 0,
+      "stuck_events": 0,
+      "team": 0,
+      "time_alive_s": 273.36,
+      "time_near_objective_s": 175.584,
+      "time_on_objective_s": 127.60000000000001,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 9,
+          "authored_ability_state": true,
+          "hint": "Travel / Tap",
+          "not_ready": 102,
+          "presses": 10,
+          "situations_seen": 121
+        },
+        "ability2": {
+          "activations": 16,
+          "authored_ability_state": true,
+          "hint": "Travel / Tap",
+          "not_ready": 82,
+          "presses": 27,
+          "situations_seen": 120
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 221,
+          "presses": 75,
+          "shots": 417
+        },
+        "secondary": {
+          "activations": 16,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 14.0 } / Hold { ticks: 60, exclusive: true }",
+          "not_ready": 38,
+          "presses": 17,
+          "situations_seen": 72
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 12.0 } / Tap",
+          "not_ready": 91,
+          "presses": 0,
+          "situations_seen": 91
+        }
+      },
+      "accuracy": 0.5299760191846523,
+      "controller": "A0004200",
+      "critical_hits": 1,
+      "damage_dealt": 1544.7840364757521,
+      "damage_taken": 2097.577867110986,
+      "deaths": 7,
+      "difficulty": "medium",
+      "distance_walked_m": 896.0233566521231,
+      "engagements": 42,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Sombra",
+      "hits": 221,
+      "kills": 5,
+      "max_ult_charge_percent": 59.98457554408482,
+      "never_used": [
+        {
+          "reason": "ultimate never charged (peak 60%)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Damage",
+      "role_metrics": {
+        "flank_engagements": 3,
+        "flank_index": 0.07142857142857142,
+        "front_line_index_m": 0.39097400434640095
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 417,
+      "stuck_events": 0,
+      "team": 0,
+      "time_alive_s": 257.456,
+      "time_near_objective_s": 140.512,
+      "time_on_objective_s": 116.48,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 8,
+          "authored_ability_state": false,
+          "hint": "Travel / Hold { ticks: 180, exclusive: false }",
+          "not_ready": 49,
+          "presses": 11,
+          "situations_seen": 74
+        },
+        "ability2": {
+          "activations": 4,
+          "authored_ability_state": true,
+          "hint": "Hurt(0.6) / Tap",
+          "not_ready": 6,
+          "presses": 5,
+          "situations_seen": 13
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 207,
+          "presses": 103,
+          "shots": 357
+        },
+        "secondary": {
+          "activations": 7,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 30.0 } / Tap",
+          "not_ready": 117,
+          "presses": 7,
+          "situations_seen": 131
+        },
+        "ultimate": {
+          "activations": 1,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 35.0 } / Tap",
+          "not_ready": 130,
+          "presses": 1,
+          "situations_seen": 131
+        }
+      },
+      "accuracy": 0.5798319327731093,
+      "controller": "A0004300",
+      "critical_hits": 2,
+      "damage_dealt": 4440.818034562926,
+      "damage_taken": 2055.3619501451285,
+      "deaths": 6,
+      "difficulty": "medium",
+      "distance_walked_m": 710.7089607917407,
+      "engagements": 65,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Soldier: 76",
+      "hits": 207,
+      "kills": 8,
+      "max_ult_charge_percent": 100.0,
+      "never_used": [],
+      "other_ability_activations": 0,
+      "role": "Damage",
+      "role_metrics": {
+        "flank_engagements": 3,
+        "flank_index": 0.046153846153846156,
+        "front_line_index_m": 1.4065661271569923
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 284.6349212298278,
+      "shots": 357,
+      "stuck_events": 0,
+      "team": 0,
+      "time_alive_s": 267.456,
+      "time_near_objective_s": 173.632,
+      "time_on_objective_s": 132.608,
+      "ultimate_uses": 1
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 16,
+          "authored_ability_state": true,
+          "hint": "AllyHurt / Tap",
+          "not_ready": 0,
+          "presses": 16,
+          "situations_seen": 29
+        },
+        "ability2": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": "Off(\"resurrect needs a dead-ally soul target\") / Tap",
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 0,
+          "presses": 101,
+          "shots": 0
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "AllyHurt / Tap",
+          "not_ready": 96,
+          "presses": 0,
+          "situations_seen": 96
+        }
+      },
+      "accuracy": 0.0,
+      "controller": "A0004400",
+      "critical_hits": 0,
+      "damage_dealt": 0.0,
+      "damage_taken": 1362.786727412257,
+      "deaths": 5,
+      "difficulty": "medium",
+      "distance_walked_m": 525.3224285174877,
+      "engagements": 0,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Mercy",
+      "hits": 0,
+      "kills": 0,
+      "max_ult_charge_percent": 27.472527472527474,
+      "never_used": [
+        {
+          "reason": "disabled for AI: resurrect needs a dead-ally soul target",
+          "slot": "ability2"
+        },
+        {
+          "reason": "ultimate never charged (peak 27%)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Support",
+      "role_metrics": {
+        "allies_healed": 0,
+        "healing_per_minute": 0.0,
+        "heals_with": "primary"
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 0,
+      "stuck_events": 0,
+      "team": 0,
+      "time_alive_s": 277.488,
+      "time_near_objective_s": 187.824,
+      "time_on_objective_s": 128.304,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 10,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 15.0 } / Tap",
+          "not_ready": 72,
+          "presses": 12,
+          "situations_seen": 91
+        },
+        "ability2": {
+          "activations": 10,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 18.0 } / Tap",
+          "not_ready": 100,
+          "presses": 12,
+          "situations_seen": 124
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 2,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 97,
+          "presses": 110,
+          "shots": 130
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "AllyInFight / Tap",
+          "not_ready": 85,
+          "presses": 6,
+          "situations_seen": 94
+        }
+      },
+      "accuracy": 0.7461538461538462,
+      "controller": "A0004500",
+      "critical_hits": 0,
+      "damage_dealt": 306.7256806347816,
+      "damage_taken": 1000.0,
+      "deaths": 5,
+      "difficulty": "medium",
+      "distance_walked_m": 590.7505477660527,
+      "engagements": 10,
+      "environmental_deaths": 0,
+      "healing_done": 4325.434584339776,
+      "hero": "Ana",
+      "hits": 97,
+      "kills": 1,
+      "max_ult_charge_percent": 100.0,
+      "never_used": [
+        {
+          "reason": "pressed 6 times but the ability state never began in the runtime",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Support",
+      "role_metrics": {
+        "allies_healed": 5,
+        "healing_per_minute": 792.5525110561008,
+        "heals_with": "primary"
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 130,
+      "stuck_events": 2,
+      "team": 0,
+      "time_alive_s": 277.456,
+      "time_near_objective_s": 178.17600000000002,
+      "time_on_objective_s": 93.104,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 9,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 9.0, max: 22.0 } / Tap",
+          "not_ready": 7,
+          "presses": 9,
+          "situations_seen": 24
+        },
+        "ability2": {
+          "activations": 11,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 10.0 } / Tap",
+          "not_ready": 80,
+          "presses": 15,
+          "situations_seen": 96
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 2,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 733,
+          "presses": 82,
+          "shots": 0
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": "HurtInFight(0.45) / Tap",
+          "not_ready": 48,
+          "presses": 0,
+          "situations_seen": 48
+        }
+      },
+      "accuracy": 0.0,
+      "controller": "A0004600",
+      "critical_hits": 0,
+      "damage_dealt": 2082.572034544399,
+      "damage_taken": 1785.0000000000002,
+      "deaths": 3,
+      "difficulty": "medium",
+      "distance_walked_m": 715.4040611249619,
+      "engagements": 62,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Winston",
+      "hits": 733,
+      "kills": 2,
+      "max_ult_charge_percent": 89.41959529728084,
+      "never_used": [
+        {
+          "reason": "ultimate never charged (peak 89%)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Tank",
+      "role_metrics": {
+        "defensive_ability_uses": 11,
+        "front_line_index_m": -1.3801443698412763,
+        "team_damage_taken_share": 0.21036466810499008
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 0,
+      "stuck_events": 2,
+      "team": 1,
+      "time_alive_s": 297.456,
+      "time_near_objective_s": 160.704,
+      "time_on_objective_s": 101.12,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "Off(\"ball form cannot shoot; the AI stays in walker form\") / Tap",
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "ability2": {
+          "activations": 9,
+          "authored_ability_state": true,
+          "hint": "HurtInFight(0.8) / Tap",
+          "not_ready": 84,
+          "presses": 9,
+          "situations_seen": 107
+        },
+        "crouch": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 1,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 378,
+          "presses": 114,
+          "shots": 583
+        },
+        "secondary": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "Off(\"grapple swings need a ball-form route plan\") / Tap",
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "ultimate": {
+          "activations": 1,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 10.0 } / Tap",
+          "not_ready": 118,
+          "presses": 1,
+          "situations_seen": 120
+        }
+      },
+      "accuracy": 0.6483704974271012,
+      "controller": "A0004700",
+      "critical_hits": 1,
+      "damage_dealt": 1906.4522477192402,
+      "damage_taken": 2763.999999999995,
+      "deaths": 3,
+      "difficulty": "medium",
+      "distance_walked_m": 675.4108834777935,
+      "engagements": 54,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Wrecking Ball",
+      "hits": 378,
+      "kills": 5,
+      "max_ult_charge_percent": 100.0,
+      "never_used": [
+        {
+          "reason": "disabled for AI: grapple swings need a ball-form route plan",
+          "slot": "secondary"
+        },
+        {
+          "reason": "disabled for AI: ball form cannot shoot; the AI stays in walker form",
+          "slot": "ability1"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Tank",
+      "role_metrics": {
+        "defensive_ability_uses": 9,
+        "front_line_index_m": 0.5817254809785319,
+        "team_damage_taken_share": 0.3257411443373622
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 583,
+      "stuck_events": 1,
+      "team": 1,
+      "time_alive_s": 297.456,
+      "time_near_objective_s": 186.16,
+      "time_on_objective_s": 140.624,
+      "ultimate_uses": 1
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 3,
+          "authored_ability_state": true,
+          "hint": "Hurt(0.35) / Tap",
+          "not_ready": 11,
+          "presses": 3,
+          "situations_seen": 15
+        },
+        "ability2": {
+          "activations": 1,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 6.0, max: 20.0 } / Confirm { delay: 25, with: Primary }",
+          "not_ready": 6,
+          "presses": 70,
+          "situations_seen": 135
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 3,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 554,
+          "presses": 165,
+          "shots": 787
+        },
+        "secondary": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "ultimate": {
+          "activations": 1,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 15.0 } / Tap",
+          "not_ready": 138,
+          "presses": 1,
+          "situations_seen": 139
+        }
+      },
+      "accuracy": 0.7039390088945362,
+      "controller": "A0004800",
+      "critical_hits": 0,
+      "damage_dealt": 1406.7217652785735,
+      "damage_taken": 1133.4300064634813,
+      "deaths": 2,
+      "difficulty": "medium",
+      "distance_walked_m": 605.4904445111931,
+      "engagements": 97,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Mei",
+      "hits": 554,
+      "kills": 3,
+      "max_ult_charge_percent": 100.0,
+      "never_used": [
+        {
+          "reason": "no AI usage hint for this slot (never pressed)",
+          "slot": "secondary"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Damage",
+      "role_metrics": {
+        "flank_engagements": 0,
+        "flank_index": 0.0,
+        "front_line_index_m": 1.7719209373624039
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 516.0300073217882,
+      "shots": 787,
+      "stuck_events": 3,
+      "team": 1,
+      "time_alive_s": 307.456,
+      "time_near_objective_s": 186.368,
+      "time_on_objective_s": 132.512,
+      "ultimate_uses": 1
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 24,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 30.0 } / Tap",
+          "not_ready": 105,
+          "presses": 29,
+          "situations_seen": 156
+        },
+        "ability2": {
+          "activations": 10,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 15.0 } / Tap",
+          "not_ready": 109,
+          "presses": 10,
+          "situations_seen": 135
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 2,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 338,
+          "presses": 2,
+          "shots": 1016
+        },
+        "secondary": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 125,
+          "situations_seen": 0
+        },
+        "ultimate": {
+          "activations": 1,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 20.0 } / Tap",
+          "not_ready": 149,
+          "presses": 1,
+          "situations_seen": 150
+        }
+      },
+      "accuracy": 0.33267716535433073,
+      "controller": "A0004900",
+      "critical_hits": 16,
+      "damage_dealt": 3380.653093909865,
+      "damage_taken": 645.0,
+      "deaths": 2,
+      "difficulty": "medium",
+      "distance_walked_m": 554.906397949301,
+      "engagements": 79,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Torbjörn",
+      "hits": 338,
+      "kills": 6,
+      "max_ult_charge_percent": 100.0,
+      "never_used": [],
+      "other_ability_activations": 0,
+      "role": "Damage",
+      "role_metrics": {
+        "flank_engagements": 0,
+        "flank_index": 0.0,
+        "front_line_index_m": 0.9153878074655266
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 1016,
+      "stuck_events": 2,
+      "team": 1,
+      "time_alive_s": 307.456,
+      "time_near_objective_s": 179.616,
+      "time_on_objective_s": 117.04,
+      "ultimate_uses": 1
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": "AllyHurt / Tap",
+          "not_ready": 60,
+          "presses": 22,
+          "situations_seen": 97
+        },
+        "ability2": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": "Enemy { min: 0.0, max: 35.0 } / Tap",
+          "not_ready": 146,
+          "presses": 19,
+          "situations_seen": 174
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 3,
+          "situations_seen": 0
+        },
+        "melee": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 0,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 129,
+          "presses": 140,
+          "shots": 220
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "HurtInFight(0.7) / Tap",
+          "not_ready": 9,
+          "presses": 0,
+          "situations_seen": 11
+        }
+      },
+      "accuracy": 0.5863636363636363,
+      "controller": "A0004A00",
+      "critical_hits": 1,
+      "damage_dealt": 5733.585391688827,
+      "damage_taken": 495.90545649970454,
+      "deaths": 1,
+      "difficulty": "medium",
+      "distance_walked_m": 475.4851260040189,
+      "engagements": 94,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Zenyatta",
+      "hits": 129,
+      "kills": 16,
+      "max_ult_charge_percent": 100.0,
+      "never_used": [
+        {
+          "reason": "never ready when its situation arose (cooldown or still running)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Support",
+      "role_metrics": {
+        "allies_healed": 0,
+        "healing_per_minute": 0.0,
+        "heals_with": "abilities"
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 0.0,
+      "shots": 220,
+      "stuck_events": 3,
+      "team": 1,
+      "time_alive_s": 317.456,
+      "time_near_objective_s": 202.704,
+      "time_on_objective_s": 136.94400000000002,
+      "ultimate_uses": 0
+    },
+    {
+      "abilities": {
+        "ability1": {
+          "activations": 11,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 4.0, max: 18.0 } / Tap",
+          "not_ready": 15,
+          "presses": 11,
+          "situations_seen": 38
+        },
+        "ability2": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "AllyHurt / Tap",
+          "not_ready": 0,
+          "presses": 19,
+          "situations_seen": 32
+        },
+        "jump": {
+          "activations": 0,
+          "authored_ability_state": false,
+          "hint": null,
+          "not_ready": 0,
+          "presses": 1,
+          "situations_seen": 0
+        },
+        "primary": {
+          "hits": 51,
+          "presses": 67,
+          "shots": 0
+        },
+        "secondary": {
+          "activations": 22,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 6.0, max: 30.0 } / Hold { ticks: 90, exclusive: true }",
+          "not_ready": 0,
+          "presses": 20,
+          "situations_seen": 33
+        },
+        "ultimate": {
+          "activations": 0,
+          "authored_ability_state": true,
+          "hint": "Enemy { min: 0.0, max: 15.0 } / Tap",
+          "not_ready": 89,
+          "presses": 0,
+          "situations_seen": 89
+        }
+      },
+      "accuracy": 0.0,
+      "controller": "A0004B00",
+      "critical_hits": 0,
+      "damage_dealt": 1850.4854233678925,
+      "damage_taken": 1661.9297485367442,
+      "deaths": 4,
+      "difficulty": "medium",
+      "distance_walked_m": 802.9645717059083,
+      "engagements": 33,
+      "environmental_deaths": 0,
+      "healing_done": 0.0,
+      "hero": "Brigitte",
+      "hits": 51,
+      "kills": 3,
+      "max_ult_charge_percent": 70.7360621861049,
+      "never_used": [
+        {
+          "reason": "pressed 19 times but the ability state never began in the runtime",
+          "slot": "ability2"
+        },
+        {
+          "reason": "ultimate never charged (peak 71%)",
+          "slot": "ultimate"
+        }
+      ],
+      "other_ability_activations": 0,
+      "role": "Support",
+      "role_metrics": {
+        "allies_healed": 0,
+        "healing_per_minute": 0.0,
+        "heals_with": "abilities"
+      },
+      "script_diagnostic_samples": [],
+      "script_diagnostics": 0,
+      "script_halted_ticks": 0,
+      "self_healing": 848.7672488705301,
+      "shots": 0,
+      "stuck_events": 1,
+      "team": 1,
+      "time_alive_s": 287.456,
+      "time_near_objective_s": 133.76,
+      "time_on_objective_s": 66.70400000000001,
+      "ultimate_uses": 0
+    }
+  ],
+  "difficulty": [
+    "medium",
+    "medium"
+  ],
+  "duration_s": 327.456,
+  "kill_feed": [
+    {
+      "killed_by": true,
+      "source": "1:Torbjörn",
+      "t": 92.864,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Wrecking Ball",
+      "t": 95.824,
+      "victim": "0:Reinhardt"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Torbjörn",
+      "t": 97.824,
+      "victim": "0:Zarya"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Wrecking Ball",
+      "t": 99.168,
+      "victim": "0:Soldier: 76"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Wrecking Ball",
+      "t": 99.76,
+      "victim": "0:Ana"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 100.848,
+      "victim": "0:Mercy"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 119.104,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 127.04,
+      "victim": "1:Brigitte"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 129.904,
+      "victim": "0:Reinhardt"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 136.624,
+      "victim": "1:Winston"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Torbjörn",
+      "t": 139.488,
+      "victim": "0:Zarya"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Wrecking Ball",
+      "t": 142.68800000000002,
+      "victim": "0:Mercy"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Torbjörn",
+      "t": 143.472,
+      "victim": "0:Soldier: 76"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Wrecking Ball",
+      "t": 145.824,
+      "victim": "0:Ana"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Brigitte",
+      "t": 157.568,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Torbjörn",
+      "t": 167.232,
+      "victim": "0:Reinhardt"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 178.17600000000002,
+      "victim": "0:Soldier: 76"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Brigitte",
+      "t": 188.304,
+      "victim": "0:Zarya"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 191.15200000000002,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Mei",
+      "t": 191.312,
+      "victim": "0:Ana"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Brigitte",
+      "t": 195.28,
+      "victim": "0:Mercy"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 199.936,
+      "victim": "1:Mei"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Torbjörn",
+      "t": 202.89600000000002,
+      "victim": "0:Reinhardt"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 202.992,
+      "victim": "1:Torbjörn"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 204.448,
+      "victim": "0:Soldier: 76"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Sombra",
+      "t": 215.392,
+      "victim": "1:Winston"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Zarya",
+      "t": 220.272,
+      "victim": "1:Brigitte"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Sombra",
+      "t": 225.232,
+      "victim": "1:Wrecking Ball"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 226.816,
+      "victim": "1:Zenyatta"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 236.816,
+      "victim": "1:Mei"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 240.784,
+      "victim": "1:Torbjörn"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Sombra",
+      "t": 249.776,
+      "victim": "1:Brigitte"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 253.6,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Soldier: 76",
+      "t": 256.656,
+      "victim": "1:Wrecking Ball"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Ana",
+      "t": 261.68,
+      "victim": "1:Winston"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 269.84000000000003,
+      "victim": "0:Zarya"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Mei",
+      "t": 279.504,
+      "victim": "0:Reinhardt"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Sombra",
+      "t": 280.528,
+      "victim": "1:Brigitte"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 282.384,
+      "victim": "0:Soldier: 76"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 286.656,
+      "victim": "0:Ana"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 288.736,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 290.72,
+      "victim": "0:Mercy"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 298.656,
+      "victim": "0:Zarya"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Winston",
+      "t": 304.608,
+      "victim": "0:Soldier: 76"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Mei",
+      "t": 307.408,
+      "victim": "0:Reinhardt"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 312.544,
+      "victim": "0:Ana"
+    },
+    {
+      "killed_by": true,
+      "source": "0:Sombra",
+      "t": 315.104,
+      "victim": "1:Wrecking Ball"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 315.12,
+      "victim": "0:Sombra"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Zenyatta",
+      "t": 317.488,
+      "victim": "0:Mercy"
+    },
+    {
+      "killed_by": true,
+      "source": "1:Winston",
+      "t": 323.36,
+      "victim": "0:Zarya"
+    }
+  ],
+  "map": {
+    "guid": "08000000000001D4",
+    "name": "Numbani"
+  },
+  "mode": "Hybrid",
+  "ms_per_tick": 2.1866429590540406,
+  "name": "05_hybrid_medium_A_vs_H",
+  "objective": {
+    "capture": {
+      "active_point": 0,
+      "active_point_peak": 1.0,
+      "active_point_progress": 1.0,
+      "overtime": false,
+      "phase": "Complete",
+      "points": 1,
+      "points_captured": 1,
+      "winner": 1
+    },
+    "escort": {
+      "checkpoints": 2,
+      "checkpoints_reached": 2,
+      "overtime": false,
+      "payload_distance_m": 174.53611721542043,
+      "phase": "Complete",
+      "progress": 1.0,
+      "track_length_m": 174.53611721542043,
+      "winner": 1
+    },
+    "kind": "hybrid",
+    "payload_unlocked": true
+  },
+  "outcome": {
+    "decided_at_s": 322.656,
+    "finished": true,
+    "winner": 1
+  },
+  "seats_lost": 0,
+  "seed": 22,
+  "teams": [
+    {
+      "damage_dealt": 8485.26521149993,
+      "damage_taken": 16360.469956508796,
+      "deaths": 35,
+      "difficulty": "medium",
+      "healing_done": 4325.434584339776,
+      "kills": 15,
+      "team": 0
+    },
+    {
+      "damage_dealt": 16360.469956508798,
+      "damage_taken": 8485.265211499925,
+      "deaths": 15,
+      "difficulty": "medium",
+      "healing_done": 0.0,
+      "kills": 35,
+      "team": 1
+    }
+  ],
+  "ticks": 20466,
+  "ticks_played": 20466,
+  "ticks_requested": 37500,
+  "timeline": [
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 0.0,
+          "active_point_progress": 0.0,
+          "overtime": false,
+          "phase": "Assemble",
+          "points": 1,
+          "points_captured": 0,
+          "winner": null
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 0.0,
+          "phase": "Assemble",
+          "progress": 0.0,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": false
+      },
+      "t": 30.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 0.0,
+          "active_point_progress": 0.0,
+          "overtime": false,
+          "phase": "Setup",
+          "points": 1,
+          "points_captured": 0,
+          "winner": null
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 0.0,
+          "phase": "Setup",
+          "progress": 0.0,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": false
+      },
+      "t": 60.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 0.0,
+          "active_point_progress": 0.0,
+          "overtime": false,
+          "phase": "Active",
+          "points": 1,
+          "points_captured": 0,
+          "winner": null
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 0.0,
+          "phase": "Active",
+          "progress": 0.0,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": false
+      },
+      "t": 90.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 0.0,
+          "phase": "Active",
+          "progress": 0.0,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 120.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 33.17018510725002,
+          "phase": "Active",
+          "progress": 0.19004768546735726,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 150.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 0,
+          "overtime": false,
+          "payload_distance_m": 84.86058510725431,
+          "phase": "Active",
+          "progress": 0.48620644518243467,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 180.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 1,
+          "overtime": false,
+          "payload_distance_m": 112.43033076063772,
+          "phase": "Active",
+          "progress": 0.6441665630837374,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 210.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 1,
+          "overtime": false,
+          "payload_distance_m": 127.63033076063958,
+          "phase": "Active",
+          "progress": 0.7312545551996691,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 240.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 1,
+          "overtime": false,
+          "payload_distance_m": 127.63033076063958,
+          "phase": "Active",
+          "progress": 0.7312545551996691,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 270.0
+    },
+    {
+      "objective": {
+        "capture": {
+          "active_point": 0,
+          "active_point_peak": 1.0,
+          "active_point_progress": 1.0,
+          "overtime": false,
+          "phase": "Complete",
+          "points": 1,
+          "points_captured": 1,
+          "winner": 1
+        },
+        "escort": {
+          "checkpoints": 2,
+          "checkpoints_reached": 1,
+          "overtime": false,
+          "payload_distance_m": 139.26313076064082,
+          "phase": "Active",
+          "progress": 0.7979043706395503,
+          "track_length_m": 174.53611721542043,
+          "winner": null
+        },
+        "kind": "hybrid",
+        "payload_unlocked": true
+      },
+      "t": 300.0
+    }
+  ],
+  "unattributed_damage": 0.0,
+  "wall_seconds": 44.7518348
+}

@@ -1,0 +1,17 @@
+match,map,mode,difficulty,winner,finished,minutes,kills_blue,kills_red,objective,bots_failing,avg_bot_score,score,grade
+01_escort_easy_A_vs_E,Dorado,Escort,easy vs easy,Blue,yes,7.8,27,54,payload 178 of 278 m,1,86,86,A
+02_escort_medium_B_vs_C,Junkertown,Escort,medium vs medium,Red,yes,5.7,10,43,payload 289 of 289 m,1,81,81,B
+03_escort_hard_D_vs_F,Rialto,Escort,hard vs hard,Red,yes,5.9,21,54,payload 302 of 302 m,1,79,79,B
+04_hybrid_easy_C_vs_G,King's Row,Hybrid,easy vs easy,none,no,10.0,49,40,"1 of 1 points taken, payload 118 of 192 m",1,81,71,B
+05_hybrid_medium_A_vs_H,Numbani,Hybrid,medium vs medium,Red,yes,5.5,15,35,"1 of 1 points taken, payload 175 of 175 m",0,81,81,B
+06_hybrid_hard_E_vs_B,Eichenwalde,Hybrid,hard vs hard,Blue,yes,6.3,47,4,"0 of 1 points taken, payload 0 of 203 m",3,61,61,C
+07_assault_easy_F_vs_D,Temple of Anubis,Assault,easy vs easy,Blue,yes,5.3,36,4,0 of 2 points taken,2,68,68,C
+08_assault_medium_G_vs_A,Hanamura,Assault,medium vs medium,Red,yes,5.8,29,28,2 of 2 points taken,1,74,74,B
+09_assault_hard_H_vs_C,Volskaya Industries,Assault,hard vs hard,Red,yes,8.4,43,46,2 of 2 points taken,0,87,87,A
+10_control_easy_B_vs_E,Lijiang Tower,Control,easy vs easy,Red,yes,7.9,17,47,rounds 0-2,0,68,68,C
+11_control_medium_D_vs_G,Ilios,Control,medium vs medium,Red,yes,7.0,7,39,rounds 0-2,3,58,58,C
+12_control_hard_A_vs_F,Oasis,Control,hard vs hard,Red,yes,8.1,25,43,rounds 0-2,1,71,71,B
+13_escort_medium_I_vs_J,Dorado,Escort,medium vs medium,Blue,yes,5.3,61,12,payload 0 of 278 m,0,80,80,B
+14_control_hard-easy_E_vs_E,Busan,Control,hard vs easy,Blue,yes,7.0,73,0,rounds 2-0,4,53,53,D
+15_hybrid_easy-hard_E_vs_E,King's Row,Hybrid,easy vs hard,Red,yes,4.1,2,36,"1 of 1 points taken, payload 192 of 192 m",1,64,64,C
+16_assault_hard-medium_J_vs_I,Hanamura,Assault,hard vs medium,Red,yes,4.4,22,19,2 of 2 points taken,1,69,69,C

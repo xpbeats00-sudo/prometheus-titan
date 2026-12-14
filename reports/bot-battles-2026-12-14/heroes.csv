@@ -1,0 +1,33 @@
+hero,role,games,kills_per_game,deaths_per_game,damage_per_game,healing_per_game,ability_use_rate,never_used_in_any_game,ultimates_per_game,objective_share,front_line_m,flank_index,faults,score,grade
+Ana,Support,9,2.0,4.1,650,3471,0.67,ultimate,0.0,0.5,,,0,83,B
+Ashe,Damage,3,2.3,7.0,1487,0,0.56,ultimate,0.0,0.26,4.4,0.02,0,60,C
+Baptiste,Support,8,3.5,4.1,1872,193,0.67,none,0.1,0.63,,,0,78,B
+Bastion,Damage,7,7.9,4.0,2496,0,0.24,ability1 / ultimate,0.0,0.61,0.1,0.03,0,63,C
+Brigitte,Support,5,1.2,8.4,1157,0,0.5,ability2 / ultimate,0.0,0.3,,,0,62,C
+Cassidy,Damage,3,12.0,5.0,5023,0,1.0,none,2.0,0.61,0.9,0.0,0,98,A
+D.Va,Tank,8,0.5,3.4,712,0,0.0,ultimate,0.0,0.21,-3.2,,0,35,F
+Doomfist,Damage,2,7.0,4.5,2032,0,0.88,none,0.5,0.26,-12.1,0.07,0,80,B
+Echo,Damage,2,8.0,7.0,5408,0,0.75,ultimate,0.0,0.58,0.7,0.01,0,90,A
+Genji,Damage,3,2.3,8.7,2160,0,0.5,secondary / ultimate,0.0,0.16,-2.3,0.24,0,68,C
+Hanzo,Damage,3,15.7,2.7,5631,0,0.0,not measurable,2.0,0.77,3.4,0.0,0,85,A
+Junkrat,Damage,3,13.7,6.3,4779,0,0.67,ultimate,0.0,0.56,-0.2,0.01,0,88,A
+Lúcio,Support,8,6.5,5.5,2191,0,0.47,ability1 / ultimate,0.0,0.43,,,0,74,B
+Mei,Damage,2,1.5,4.0,1146,0,0.75,secondary,1.0,0.67,2.9,0.01,0,70,B
+Mercy,Support,9,0.0,6.0,0,0,0.5,ultimate,0.0,0.37,,,7,35,F
+Moira,Support,6,0.2,5.3,1377,2329,0.78,none,0.5,0.6,,,0,83,B
+Orisa,Tank,6,8.0,2.7,3386,0,0.75,ultimate,0.0,0.64,1.4,,0,88,A
+Pharah,Damage,3,10.3,6.3,4673,0,1.0,none,0.7,0.6,1.3,0.03,0,100,A
+Reaper,Damage,10,7.8,5.8,2545,0,0.9,none,0.3,0.43,-8.2,0.01,0,80,B
+Reinhardt,Tank,9,3.6,5.3,1678,0,0.81,none,0.2,0.4,-2.4,,0,76,B
+Roadhog,Tank,12,5.5,3.9,1986,0,0.78,none,0.7,0.56,2.1,,0,82,B
+Sigma,Tank,6,8.0,4.3,2934,0,0.88,none,0.5,0.4,1.1,,0,89,A
+Soldier: 76,Damage,11,9.8,5.4,3506,0,0.88,none,0.9,0.55,4.0,0.03,0,88,A
+Sombra,Damage,9,3.3,8.3,1518,0,0.75,ultimate,0.0,0.35,-1.6,0.01,0,72,B
+Symmetra,Damage,2,11.5,2.5,2642,0,0.38,secondary / ability2,1.0,0.42,4.5,0.05,0,62,C
+Torbjörn,Damage,2,10.0,3.5,5022,0,1.0,none,1.5,0.68,1.6,0.01,0,98,A
+Tracer,Damage,3,2.0,8.3,1643,0,0.67,ultimate,0.0,0.19,0.5,0.07,0,67,C
+Widowmaker,Damage,3,7.0,2.7,2556,0,0.56,ability1,0.7,0.64,-2.1,0.0,0,79,B
+Winston,Tank,5,1.2,7.8,1566,0,0.9,none,0.0,0.3,-3.2,,0,81,B
+Wrecking Ball,Tank,5,2.8,6.2,1259,0,0.4,secondary,0.4,0.35,-3.3,,0,51,D
+Zarya,Tank,13,3.7,4.8,1350,0,0.36,ability2,0.2,0.53,1.6,,0,65,C
+Zenyatta,Support,12,6.2,4.5,3472,0,0.17,none,0.3,0.52,,,0,62,C
